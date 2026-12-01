@@ -18,8 +18,10 @@
 *.yml       text
 *.yaml      text
 *.xml       text
-*.meta      text          # Unity .meta 是 YAML 文本，绝不可当二进制
-*.asset     text          # Unity 序列化资源为 YAML 文本
+# Unity .meta 是 YAML 文本，绝不可当二进制
+*.meta      text
+# Unity 序列化资源为 YAML 文本
+*.asset     text
 *.prefab    text
 *.unity     text
 *.mat       text

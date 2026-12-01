@@ -1,0 +1,62 @@
+# ============================================================
+# Git 属性：文本归一化 + Unity 专用 diff/merge 规则
+# 本仓库最大单文件 16 MB，远低于 GitHub 100 MB 上限，
+# 因此默认【不启用 Git LFS】—— 直接 git push 即可，最省事。
+# 日后仓库变大，可按 docs/GITHUB_UPLOAD.md 的「可选：启用 LFS」一节开启。
+# ============================================================
+
+* text=auto eol=lf
+
+# 代码与配置：按文本处理，获得可读 diff
+*.cs        text diff=csharp
+*.shader    text
+*.cginc     text
+*.hlsl      text
+*.json      text
+*.md        text diff=markdown
+*.txt       text
+*.yml       text
+*.yaml      text
+*.xml       text
+*.meta      text          # Unity .meta 是 YAML 文本，绝不可当二进制
+*.asset     text          # Unity 序列化资源为 YAML 文本
+*.prefab    text
+*.unity     text
+*.mat       text
+*.anim      text
+*.controller text
+*.settings  text
+*.physicsMaterial2D text
+*.gitignore text
+*.gitattributes text
+
+# 二进制资源：不做文本转换（保留原始字节）
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.psd   binary
+*.tga   binary
+*.exr   binary
+*.tif   binary
+*.tiff  binary
+*.fbx   binary
+*.obj   binary
+*.blend binary
+*.wav   binary
+*.mp3   binary
+*.ogg   binary
+*.aif   binary
+*.mp4   binary
+*.mov   binary
+*.ttf   binary
+*.otf   binary
+*.dll   binary
+*.exe   binary
+*.ico   binary
+*.zip   binary
+*.unitypackage binary
+
+# Unity 资源合并冲突时保留双方，交由编辑器处理
+*.asset   merge=unityyamlmerge eol=lf
+*.prefab  merge=unityyamlmerge eol=lf
+*.unity   merge=unityyamlmerge eol=lf

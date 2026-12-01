@@ -1,0 +1,1683 @@
+{
+  "generatedAt": "2026-12-01T22:04:34",
+  "editorVersion": "2022.3.62f1c1",
+  "projectRoot": "F:\\feiniao_Unity files",
+  "cacheDir": "C:\\Users\\高梵\\AppData\\Local\\Unity\\cache\\packages\\packages.unity.cn",
+  "packages": [
+    {
+      "id": "com.unity.2d.animation",
+      "cn": "2D 骨骼动画",
+      "desc": "Sprite 骨骼绑定与蒙皮动画",
+      "primary": "2D",
+      "tags": [
+        "2D"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "5.2.7",
+        "9.2.0"
+      ],
+      "sizeMB": 49.85
+    },
+    {
+      "id": "com.unity.2d.aseprite",
+      "cn": "Aseprite 导入器",
+      "desc": "导入 Aseprite 像素动画工程",
+      "primary": "2D",
+      "tags": [
+        "2D"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.1.9"
+      ],
+      "sizeMB": 2.22
+    },
+    {
+      "id": "com.unity.2d.common",
+      "cn": "2D 通用运行时",
+      "desc": "2D 工具集共享运行时",
+      "primary": "2D",
+      "tags": [
+        "2D"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "4.2.1",
+        "8.1.0"
+      ],
+      "sizeMB": 0.44
+    },
+    {
+      "id": "com.unity.2d.path",
+      "cn": "2D 路径编辑",
+      "desc": "Spline 路径编辑基础",
+      "primary": "2D",
+      "tags": [
+        "2D"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "4.0.2"
+      ],
+      "sizeMB": 0.21
+    },
+    {
+      "id": "com.unity.2d.pixel-perfect",
+      "cn": "像素完美相机",
+      "desc": "像素对齐渲染，避免抖动",
+      "primary": "2D",
+      "tags": [
+        "2D",
+        "2.5D"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "4.0.1",
+        "5.1.0"
+      ],
+      "sizeMB": 0.93
+    },
+    {
+      "id": "com.unity.2d.psdimporter",
+      "cn": "PSD 导入器",
+      "desc": "Photoshop 分层文件导入",
+      "primary": "2D",
+      "tags": [
+        "2D"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "4.3.1",
+        "8.1.0"
+      ],
+      "sizeMB": 3.08
+    },
+    {
+      "id": "com.unity.2d.spriteshape",
+      "cn": "2D 精灵形变",
+      "desc": "沿路径生成可变形状地形/精灵",
+      "primary": "2D",
+      "tags": [
+        "2D",
+        "2.5D"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "5.3.0",
+        "9.1.0"
+      ],
+      "sizeMB": 11.52
+    },
+    {
+      "id": "com.unity.2d.tilemap.extras",
+      "cn": "Tilemap 扩展",
+      "desc": "规则瓦片、随机瓦片等扩展",
+      "primary": "2D",
+      "tags": [
+        "2D"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "3.1.3"
+      ],
+      "sizeMB": 1.93
+    },
+    {
+      "id": "com.unity.ads",
+      "cn": "Unity Ads",
+      "desc": "广告变现",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "4.4.2"
+      ],
+      "sizeMB": 44.82
+    },
+    {
+      "id": "com.unity.ai.navigation",
+      "cn": "AI Navigation",
+      "desc": "NavMesh 寻路",
+      "primary": "3D",
+      "tags": [
+        "3D",
+        "2.5D"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.1.6"
+      ],
+      "sizeMB": 12.72
+    },
+    {
+      "id": "com.unity.analytics",
+      "cn": "Legacy Analytics",
+      "desc": "旧版数据分析",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "3.8.1"
+      ],
+      "sizeMB": 0.37
+    },
+    {
+      "id": "com.unity.burst",
+      "cn": "Burst 编译器",
+      "desc": "高性能 C# 编译",
+      "primary": "3D",
+      "tags": [
+        "3D",
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.8.21"
+      ],
+      "sizeMB": 1127.53
+    },
+    {
+      "id": "com.unity.collab-proxy",
+      "cn": "Version Control",
+      "desc": "Plastic SCM / 版本控制",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "2.0.4",
+        "2.10.1",
+        "2.10.2",
+        "2.11.3",
+        "2.11.4",
+        "2.12.4",
+        "2.7.1",
+        "2.9.3"
+      ],
+      "sizeMB": 34.21
+    },
+    {
+      "id": "com.unity.collections",
+      "cn": "Collections",
+      "desc": "非托管集合类型",
+      "primary": "3D",
+      "tags": [
+        "3D",
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.2.4"
+      ],
+      "sizeMB": 3.32
+    },
+    {
+      "id": "com.unity.editorcoroutines",
+      "cn": "Editor Coroutines",
+      "desc": "编辑器协程",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0.02
+    },
+    {
+      "id": "com.unity.ext.nunit",
+      "cn": "NUnit",
+      "desc": "测试断言库",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.0.6"
+      ],
+      "sizeMB": 0.32
+    },
+    {
+      "id": "com.unity.ide.rider",
+      "cn": "Rider 集成",
+      "desc": "JetBrains Rider 编辑器集成",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "3.0.21",
+        "3.0.36"
+      ],
+      "sizeMB": 0.27
+    },
+    {
+      "id": "com.unity.ide.visualstudio",
+      "cn": "Visual Studio 集成",
+      "desc": "VS 编辑器集成",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "2.0.18",
+        "2.0.22"
+      ],
+      "sizeMB": 1.5
+    },
+    {
+      "id": "com.unity.ide.vscode",
+      "cn": "VS Code 集成",
+      "desc": "VS Code 编辑器集成",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.2.5"
+      ],
+      "sizeMB": 0.07
+    },
+    {
+      "id": "com.unity.mathematics",
+      "cn": "Mathematics",
+      "desc": "SIMD 数学库",
+      "primary": "3D",
+      "tags": [
+        "3D",
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.1.0",
+        "1.2.6"
+      ],
+      "sizeMB": 8.65
+    },
+    {
+      "id": "com.unity.nuget.newtonsoft-json",
+      "cn": "Newtonsoft Json",
+      "desc": "JSON 序列化",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "3.2.1"
+      ],
+      "sizeMB": 6.84
+    },
+    {
+      "id": "com.unity.performance.profile-analyzer",
+      "cn": "Profile Analyzer",
+      "desc": "性能采样分析",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.2.3"
+      ],
+      "sizeMB": 3.31
+    },
+    {
+      "id": "com.unity.purchasing",
+      "cn": "In-App Purchasing",
+      "desc": "应用内购买",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "4.11.0"
+      ],
+      "sizeMB": 7.36
+    },
+    {
+      "id": "com.unity.searcher",
+      "cn": "Searcher",
+      "desc": "快速搜索组件",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "4.9.2"
+      ],
+      "sizeMB": 1.97
+    },
+    {
+      "id": "com.unity.services.analytics",
+      "cn": "Unity Analytics",
+      "desc": "新版数据分析服务",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "6.0.3"
+      ],
+      "sizeMB": 0.43
+    },
+    {
+      "id": "com.unity.services.core",
+      "cn": "Services Core",
+      "desc": "Unity 服务基础",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.14.0"
+      ],
+      "sizeMB": 1.07
+    },
+    {
+      "id": "com.unity.settings-manager",
+      "cn": "Settings Manager",
+      "desc": "设置持久化",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "2.1.0"
+      ],
+      "sizeMB": 0.78
+    },
+    {
+      "id": "com.unity.sysroot",
+      "cn": "Linux Sysroot",
+      "desc": "Linux 交叉编译系统根",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "2.0.10"
+      ],
+      "sizeMB": 0.59
+    },
+    {
+      "id": "com.unity.sysroot.linux-x86_64",
+      "cn": "Linux Sysroot x64",
+      "desc": "Linux x64 系统根",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "2.0.9"
+      ],
+      "sizeMB": 78.58
+    },
+    {
+      "id": "com.unity.test-framework",
+      "cn": "Test Framework",
+      "desc": "单元测试框架",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.1.33"
+      ],
+      "sizeMB": 2.45
+    },
+    {
+      "id": "com.unity.testtools.codecoverage",
+      "cn": "Code Coverage",
+      "desc": "代码覆盖率",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.2.6"
+      ],
+      "sizeMB": 9.86
+    },
+    {
+      "id": "com.unity.textmeshpro",
+      "cn": "TextMeshPro",
+      "desc": "高质量文本渲染",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "3.0.6",
+        "3.0.7"
+      ],
+      "sizeMB": 7.04
+    },
+    {
+      "id": "com.unity.timeline",
+      "cn": "Timeline",
+      "desc": "过场动画 / 序列编排",
+      "primary": "2.5D",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.4.8",
+        "1.7.7"
+      ],
+      "sizeMB": 32.02
+    },
+    {
+      "id": "com.unity.toolchain.win-x86_64-linux-x86_64",
+      "cn": "Win→Linux 工具链",
+      "desc": "Windows 上交叉编译 Linux",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "2.0.11"
+      ],
+      "sizeMB": 130.27
+    },
+    {
+      "id": "com.unity.visualscripting",
+      "cn": "Visual Scripting",
+      "desc": "可视化脚本",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "1.9.4"
+      ],
+      "sizeMB": 23.57
+    },
+    {
+      "id": "com.unity.xr.legacyinputhelpers",
+      "cn": "XR 旧输入兼容",
+      "desc": "XR 输入兼容层",
+      "primary": "3D",
+      "tags": [
+        "3D"
+      ],
+      "kind": "cached",
+      "installed": true,
+      "versions": [
+        "2.1.12"
+      ],
+      "sizeMB": 0.64
+    },
+    {
+      "id": "com.unity.addressables",
+      "cn": "Addressables",
+      "desc": "资产寻址与热更新（官方目录）",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "1.21.21"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.animation-rigging",
+      "cn": "Animation Rigging",
+      "desc": "运行时骨骼约束（官方目录）",
+      "primary": "3D",
+      "tags": [
+        "3D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "1.2.1"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.cinemachine",
+      "cn": "Cinemachine",
+      "desc": "智能相机系统（官方目录，本机未缓存）",
+      "primary": "2.5D",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "3.0.1"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.feature.2d",
+      "cn": "2D 功能特性集",
+      "desc": "2D 模板一键依赖集合",
+      "primary": "2D",
+      "tags": [
+        "2D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "2.0.1"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.feature.development",
+      "cn": "开发特性集",
+      "desc": "开发模板依赖集合",
+      "primary": "通用",
+      "tags": [
+        "通用"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.1"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.inputsystem",
+      "cn": "Input System",
+      "desc": "新版输入系统（官方目录）",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "1.7.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.localization",
+      "cn": "Localization",
+      "desc": "多语言本地化（官方目录）",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "1.4.5"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.ai",
+      "cn": "ai",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.androidjni",
+      "cn": "androidjni",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.animation",
+      "cn": "Animation 模块",
+      "desc": "动画系统",
+      "primary": "2.5D",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.assetbundle",
+      "cn": "assetbundle",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.audio",
+      "cn": "Audio 模块",
+      "desc": "音频",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.cloth",
+      "cn": "Cloth 模块",
+      "desc": "布料模拟",
+      "primary": "3D",
+      "tags": [
+        "3D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.director",
+      "cn": "Director 模块",
+      "desc": "Playable Director",
+      "primary": "2.5D",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.imageconversion",
+      "cn": "imageconversion",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.imgui",
+      "cn": "imgui",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.jsonserialize",
+      "cn": "jsonserialize",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.particlesystem",
+      "cn": "Particle System",
+      "desc": "粒子系统",
+      "primary": "3D",
+      "tags": [
+        "3D",
+        "2D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.physics",
+      "cn": "Physics 模块",
+      "desc": "编辑器内置 3D 物理",
+      "primary": "3D",
+      "tags": [
+        "3D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.physics2d",
+      "cn": "Physics 2D 模块",
+      "desc": "编辑器内置 2D 物理",
+      "primary": "2D",
+      "tags": [
+        "2D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.screencapture",
+      "cn": "screencapture",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.terrain",
+      "cn": "Terrain 模块",
+      "desc": "编辑器内置地形",
+      "primary": "3D",
+      "tags": [
+        "3D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.terrainphysics",
+      "cn": "Terrain Physics",
+      "desc": "地形物理",
+      "primary": "3D",
+      "tags": [
+        "3D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.tilemap",
+      "cn": "Tilemap 模块",
+      "desc": "编辑器内置瓦片地图模块",
+      "primary": "2D",
+      "tags": [
+        "2D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.ui",
+      "cn": "ui",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.uielements",
+      "cn": "uielements",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.umbra",
+      "cn": "umbra",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.unityanalytics",
+      "cn": "unityanalytics",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.unitywebrequest",
+      "cn": "unitywebrequest",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.unitywebrequestassetbundle",
+      "cn": "unitywebrequestassetbundle",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.unitywebrequestaudio",
+      "cn": "unitywebrequestaudio",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.unitywebrequesttexture",
+      "cn": "unitywebrequesttexture",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.unitywebrequestwww",
+      "cn": "unitywebrequestwww",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.vehicles",
+      "cn": "Vehicles 模块",
+      "desc": "载具物理",
+      "primary": "3D",
+      "tags": [
+        "3D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.video",
+      "cn": "video",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.vr",
+      "cn": "VR 模块",
+      "desc": "旧版 VR",
+      "primary": "3D",
+      "tags": [
+        "3D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.wind",
+      "cn": "wind",
+      "desc": "编辑器内置模块",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.modules.xr",
+      "cn": "XR 模块",
+      "desc": "XR 基础",
+      "primary": "3D",
+      "tags": [
+        "3D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.multiplayer.center",
+      "cn": "Multiplayer Center",
+      "desc": "多人开发导航（官方目录）",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.netcode.gameobjects",
+      "cn": "Netcode for GameObjects",
+      "desc": "多人联网（官方目录）",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "1.8.1"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.probuilder",
+      "cn": "ProBuilder",
+      "desc": "编辑器内建模（官方目录）",
+      "primary": "3D",
+      "tags": [
+        "3D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "5.2.2"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.recorder",
+      "cn": "Recorder",
+      "desc": "录屏 / 序列帧导出（官方目录）",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "4.0.2"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.render-pipelines.high-definition",
+      "cn": "HDRP 高清管线",
+      "desc": "高保真 3D 渲染管线（官方目录）",
+      "primary": "3D",
+      "tags": [
+        "3D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "14.0.11"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.render-pipelines.universal",
+      "cn": "URP 通用渲染管线",
+      "desc": "支持 2D 光照与 3D 渲染的通用管线（官方目录）",
+      "primary": "2.5D",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "14.0.11"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.shadergraph",
+      "cn": "Shader Graph",
+      "desc": "可视化着色器编辑（官方目录）",
+      "primary": "2.5D",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "14.0.11"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.terrain-tools",
+      "cn": "Terrain Tools",
+      "desc": "地形雕刻工具（官方目录）",
+      "primary": "3D",
+      "tags": [
+        "3D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "4.0.5"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.ugui",
+      "cn": "Unity UI (uGUI)",
+      "desc": "传统 Canvas UI 系统",
+      "primary": "通用",
+      "tags": [
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "kind": "builtin",
+      "installed": false,
+      "versions": [
+        "1.0.0"
+      ],
+      "sizeMB": 0
+    },
+    {
+      "id": "com.unity.xr.management",
+      "cn": "XR Management",
+      "desc": "XR 插件管理（官方目录）",
+      "primary": "3D",
+      "tags": [
+        "3D"
+      ],
+      "kind": "registry",
+      "installed": false,
+      "versions": [
+        "4.4.0"
+      ],
+      "sizeMB": 0
+    }
+  ],
+  "modules": [
+    {
+      "id": "visualstudio",
+      "name": "Microsoft Visual Studio Community 2022",
+      "category": "Dev tools",
+      "selected": false,
+      "sizeMB": 1624.0,
+      "downloadUrl": "https://go.microsoft.com/fwlink/?linkid=2189815"
+    },
+    {
+      "id": "visualstudioprofessionalunityworkload",
+      "name": "Unity Game Development for Microsoft Visual Studio Professional 2022",
+      "category": "Plugins",
+      "selected": false,
+      "sizeMB": 312.5,
+      "downloadUrl": "https://aka.ms/vs/17/release/vs_Professional.exe"
+    },
+    {
+      "id": "visualstudioenterpriseunityworkload",
+      "name": "Unity Game Development for Microsoft Visual Studio Enterprise 2019",
+      "category": "Plugins",
+      "selected": false,
+      "sizeMB": 312.5,
+      "downloadUrl": "https://aka.ms/vs/17/release/vs_Enterprise.exe"
+    },
+    {
+      "id": "android",
+      "name": "Android Build Support",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 2091.05,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Android-Support-for-Editor-2022.3.62f1c1.exe"
+    },
+    {
+      "id": "ios",
+      "name": "iOS Build Support",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 2009.32,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-iOS-Support-for-Editor-2022.3.62f1c1.exe"
+    },
+    {
+      "id": "appletv",
+      "name": "tvOS Build Support",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 1989.92,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-AppleTV-Support-for-Editor-2022.3.62f1c1.exe"
+    },
+    {
+      "id": "visionos",
+      "name": "visionOS Build Support",
+      "category": "Platforms",
+      "selected": false,
+      "sizeMB": 2019.64,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-VisionOS-Support-for-Editor-2022.3.62f1c1.exe"
+    },
+    {
+      "id": "linux-il2cpp",
+      "name": "Linux Build Support (IL2CPP)",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 214.33,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Linux-IL2CPP-Support-for-Editor-2022.3.62f1c1.exe"
+    },
+    {
+      "id": "linux-mono",
+      "name": "Linux Build Support (Mono)",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 211.25,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Linux-Mono-Support-for-Editor-2022.3.62f1c1.exe"
+    },
+    {
+      "id": "linux-server",
+      "name": "Linux Dedicated Server Build Support",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 391.26,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Linux-Server-Support-for-Editor-2022.3.62f1c1.exe"
+    },
+    {
+      "id": "mac-mono",
+      "name": "Mac Build Support (Mono)",
+      "category": "Platforms",
+      "selected": false,
+      "sizeMB": 500.65,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Mac-Mono-Support-for-Editor-2022.3.62f1c1.exe"
+    },
+    {
+      "id": "mac-server",
+      "name": "Mac Dedicated Server Build Support",
+      "category": "Platforms",
+      "selected": false,
+      "sizeMB": 1801.57,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Mac-Server-Support-for-Editor-2022.3.62f1c1.exe"
+    },
+    {
+      "id": "universal-windows-platform",
+      "name": "Universal Windows Platform Build Support",
+      "category": "Platforms",
+      "selected": false,
+      "sizeMB": 1997.91,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Universal-Windows-Platform-Support-for-Editor-2022.3.62f1c1.exe"
+    },
+    {
+      "id": "webgl",
+      "name": "WebGL Build Support",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 2582.73,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-WebGL-Support-for-Editor-2022.3.62f1c1.exe"
+    },
+    {
+      "id": "windows-il2cpp",
+      "name": "Windows Build Support (IL2CPP)",
+      "category": "Platforms",
+      "selected": false,
+      "sizeMB": 372.55,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Windows-IL2CPP-Support-for-Editor-2022.3.62f1c1.exe"
+    },
+    {
+      "id": "windows-server",
+      "name": "Windows Dedicated Server Build Support",
+      "category": "Platforms",
+      "selected": false,
+      "sizeMB": 754.55,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Windows-Server-Support-for-Editor-2022.3.62f1c1.exe"
+    },
+    {
+      "id": "documentation",
+      "name": "Documentation",
+      "category": "Documentation",
+      "selected": true,
+      "sizeMB": 670.72,
+      "downloadUrl": "https://cloudmedia-docs.cdn.unity.cn/docscloudstorage/2022.3/UnityDocumentation.zip"
+    },
+    {
+      "id": "language-ja",
+      "name": "日本語",
+      "category": "Language packs (Preview)",
+      "selected": false,
+      "sizeMB": 2.61,
+      "downloadUrl": "https://new-translate.cdn.unity.cn/v1/live/54/2022.3/ja"
+    },
+    {
+      "id": "language-ko",
+      "name": "한국어",
+      "category": "Language packs (Preview)",
+      "selected": false,
+      "sizeMB": 2.47,
+      "downloadUrl": "https://new-translate.cdn.unity.cn/v1/live/54/2022.3/ko"
+    },
+    {
+      "id": "language-zh-hans",
+      "name": "简体中文",
+      "category": "Language packs (Preview)",
+      "selected": false,
+      "sizeMB": 2.28,
+      "downloadUrl": "https://new-translate.cdn.unity.cn/v1/live/54/2022.3/zh-hans"
+    },
+    {
+      "id": "language-zh-hant",
+      "name": "繁體中文",
+      "category": "Language packs (Preview)",
+      "selected": false,
+      "sizeMB": 2.28,
+      "downloadUrl": "https://new-translate.cdn.unity.cn/v1/live/54/2022.3/zh-hant"
+    },
+    {
+      "id": "android-sdk-ndk-tools",
+      "name": "Android SDK & NDK Tools",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 165.94,
+      "downloadUrl": "https://dl.google.com/android/repository/sdk-tools-windows-4333796.zip"
+    },
+    {
+      "id": "android-sdk-platform-tools",
+      "name": "Android SDK Platform Tools",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 26.89,
+      "downloadUrl": "https://dl.google.com/android/repository/platform-tools_r32.0.0-windows.zip"
+    },
+    {
+      "id": "android-sdk-build-tools",
+      "name": "Android SDK Build Tools",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 137.33,
+      "downloadUrl": "https://dl.google.com/android/repository/build-tools_r34-windows.zip"
+    },
+    {
+      "id": "android-sdk-platforms-33",
+      "name": "Android SDK Platforms 33",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 100.14,
+      "downloadUrl": "https://dl.google.com/android/repository/platform-33_r02.zip"
+    },
+    {
+      "id": "android-sdk-platforms-34",
+      "name": "Android SDK Platforms 34",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 95.37,
+      "downloadUrl": "https://dl.google.com/android/repository/platform-34-ext7_r02.zip"
+    },
+    {
+      "id": "android-sdk-platforms-35",
+      "name": "Android SDK Platforms 35",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 97.94,
+      "downloadUrl": "https://dl.google.com/android/repository/platform-35_r01.zip"
+    },
+    {
+      "id": "android-ndk",
+      "name": "Android NDK",
+      "category": "Platforms",
+      "selected": false,
+      "sizeMB": 2474.4,
+      "downloadUrl": "https://dl.google.com/android/repository/android-ndk-r23b-windows.zip"
+    },
+    {
+      "id": "android-sdk-command-line-tools",
+      "name": "Android SDK Command-Line Tools",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 114.06,
+      "downloadUrl": "https://dl.google.com/android/repository/commandlinetools-win-8092744_latest.zip"
+    },
+    {
+      "id": "android-open-jdk",
+      "name": "OpenJDK",
+      "category": "Platforms",
+      "selected": true,
+      "sizeMB": 222.87,
+      "downloadUrl": "https://download.unitychina.cn/download_unity/open-jdk/open-jdk-win-x64/jdk11.0.14.1-1_85218201fea144521d643808d167605d6d46cd4fe44ee4001991a3a4b76fdd64.zip"
+    }
+  ],
+  "projectDependencies": {
+    "Dog Knight_001": {
+      "com.unity.collab-proxy": "2.7.1",
+      "com.unity.feature.development": "1.0.1",
+      "com.unity.textmeshpro": "3.0.7",
+      "com.unity.timeline": "1.7.7",
+      "com.unity.toolchain.win-x86_64-linux-x86_64": "2.0.11",
+      "com.unity.ugui": "1.0.0",
+      "com.unity.visualscripting": "1.9.4",
+      "com.unity.modules.ai": "1.0.0",
+      "com.unity.modules.androidjni": "1.0.0",
+      "com.unity.modules.animation": "1.0.0",
+      "com.unity.modules.assetbundle": "1.0.0",
+      "com.unity.modules.audio": "1.0.0",
+      "com.unity.modules.cloth": "1.0.0",
+      "com.unity.modules.director": "1.0.0",
+      "com.unity.modules.imageconversion": "1.0.0",
+      "com.unity.modules.imgui": "1.0.0",
+      "com.unity.modules.jsonserialize": "1.0.0",
+      "com.unity.modules.particlesystem": "1.0.0",
+      "com.unity.modules.physics": "1.0.0",
+      "com.unity.modules.physics2d": "1.0.0",
+      "com.unity.modules.screencapture": "1.0.0",
+      "com.unity.modules.terrain": "1.0.0",
+      "com.unity.modules.terrainphysics": "1.0.0",
+      "com.unity.modules.tilemap": "1.0.0",
+      "com.unity.modules.ui": "1.0.0",
+      "com.unity.modules.uielements": "1.0.0",
+      "com.unity.modules.umbra": "1.0.0",
+      "com.unity.modules.unityanalytics": "1.0.0",
+      "com.unity.modules.unitywebrequest": "1.0.0",
+      "com.unity.modules.unitywebrequestassetbundle": "1.0.0",
+      "com.unity.modules.unitywebrequestaudio": "1.0.0",
+      "com.unity.modules.unitywebrequesttexture": "1.0.0",
+      "com.unity.modules.unitywebrequestwww": "1.0.0",
+      "com.unity.modules.vehicles": "1.0.0",
+      "com.unity.modules.video": "1.0.0",
+      "com.unity.modules.vr": "1.0.0",
+      "com.unity.modules.wind": "1.0.0",
+      "com.unity.modules.xr": "1.0.0"
+    },
+    "G-FlabyBirds": {
+      "com.unity.collab-proxy": "2.12.4",
+      "com.unity.feature.2d": "2.0.1",
+      "com.unity.ide.rider": "3.0.36",
+      "com.unity.ide.visualstudio": "2.0.22",
+      "com.unity.test-framework": "1.1.33",
+      "com.unity.textmeshpro": "3.0.7",
+      "com.unity.timeline": "1.7.7",
+      "com.unity.toolchain.win-x86_64-linux-x86_64": "2.0.11",
+      "com.unity.ugui": "1.0.0",
+      "com.unity.visualscripting": "1.9.4",
+      "com.unity.modules.ai": "1.0.0",
+      "com.unity.modules.androidjni": "1.0.0",
+      "com.unity.modules.animation": "1.0.0",
+      "com.unity.modules.assetbundle": "1.0.0",
+      "com.unity.modules.audio": "1.0.0",
+      "com.unity.modules.cloth": "1.0.0",
+      "com.unity.modules.director": "1.0.0",
+      "com.unity.modules.imageconversion": "1.0.0",
+      "com.unity.modules.imgui": "1.0.0",
+      "com.unity.modules.jsonserialize": "1.0.0",
+      "com.unity.modules.particlesystem": "1.0.0",
+      "com.unity.modules.physics": "1.0.0",
+      "com.unity.modules.physics2d": "1.0.0",
+      "com.unity.modules.screencapture": "1.0.0",
+      "com.unity.modules.terrain": "1.0.0",
+      "com.unity.modules.terrainphysics": "1.0.0",
+      "com.unity.modules.tilemap": "1.0.0",
+      "com.unity.modules.ui": "1.0.0",
+      "com.unity.modules.uielements": "1.0.0",
+      "com.unity.modules.umbra": "1.0.0",
+      "com.unity.modules.unityanalytics": "1.0.0",
+      "com.unity.modules.unitywebrequest": "1.0.0",
+      "com.unity.modules.unitywebrequestassetbundle": "1.0.0",
+      "com.unity.modules.unitywebrequestaudio": "1.0.0",
+      "com.unity.modules.unitywebrequesttexture": "1.0.0",
+      "com.unity.modules.unitywebrequestwww": "1.0.0",
+      "com.unity.modules.vehicles": "1.0.0",
+      "com.unity.modules.video": "1.0.0",
+      "com.unity.modules.vr": "1.0.0",
+      "com.unity.modules.wind": "1.0.0",
+      "com.unity.modules.xr": "1.0.0"
+    }
+  }
+}

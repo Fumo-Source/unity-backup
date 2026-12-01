@@ -1,0 +1,557 @@
+6eb31dd6286e3557ac94075bbf8863a4aadb4a991035ed669ffce200a1cd9b38  .gitattributes
+a2ca992235fc02dccb6a9e78ebe39d68d07792469a65ce373e2298d04f35a31a  .gitignore
+a8d13122143f6fcde0a8fd512f7b8dc575b3fbc45aba0420eef8c9606ec13f0f  docs/GITHUB_UPLOAD.md
+f2c24dd51be9d00bd1fc6ad64fe672de8b98be0537572f022f5a72821199c70e  docs/RESTORE.md
+3fe145b0f9f2e9bbf64cf58da4cc838f747feee4f0f47560497d5410df4c3549  manifest/editor-modules.json
+b2f806e013d93ca0e86bd8bcfd2d6eebe1e5cfdfee6cdc027218274bc7bdd98a  manifest/project-dependencies.md
+dabe37f4000255bb6b4bd624c97061d380e9ea9e1e8cc4adc5fe683070dcdcf9  manifest/unity-plugins.json
+0e6d035615dfaf5a07edf17707c4d0b528f21b9583f8ff428ff6beaa74a94b1d  manifest/UNITY_PLUGINS.md
+f40d7c7bb4cf4db0d96bb622ba9011e71d97cba513102bae610692e4dd676bbc  MANIFEST.md
+f24445f4481f74f7653a375e2f618e50d608b14fdacee794fcab51b8d447351c  projects/Dog Knight_001/.vsconfig
+f6a3fedd0622ec3500e6ba04f1437b47784dfff21f04675ce776468a7eb022c9  projects/Dog Knight_001/Assets/Editor/OneClickImportRPGAssets.cs
+c98a08ea5ada84b997a9f3ee2f6452f05fc5f7eb99516b0f32030528810c53d5  projects/Dog Knight_001/Assets/Editor/OneClickImportRPGAssets.cs.meta
+d4ddc830ccbd2955ec679dc130945109b4f7c5d2462e73c399c62e6e8e29d4d5  projects/Dog Knight_001/Assets/Editor/TextureSlotDoctor.cs
+18c9ada2b499b8806334f4e8c2de2fcd406abf3971b8bbd8fbb3c6f0944b0b9d  projects/Dog Knight_001/Assets/Editor/TextureSlotDoctor.cs.meta
+cc0b0b861cbc26b628aa71a55b9187993b85364524bd8a4305be1b182d2e8815  projects/Dog Knight_001/Assets/Editor/UrpOneClickSetup.cs
+47cbba3e98e1232f352915ae287b77246ab776dd103ac35a7754d1c9ce7db429  projects/Dog Knight_001/Assets/Editor/UrpOneClickSetup.cs.meta
+d04b4b9ff46f4588052ecac69ac616acd821269cb31fc1165657815b13db02e6  projects/Dog Knight_001/Assets/Editor.meta
+c7b435cc60ffcad6a71dd2523d63955ade1023f27beb7eaa101a96cccf2ee787  projects/Dog Knight_001/Assets/RPGPlayable/Editor/RpgPlaygroundBuilder.cs
+24d12136f6cb1af7e955488371baee38bafd89f42bc4d8c1c7b1dbe59e234401  projects/Dog Knight_001/Assets/RPGPlayable/Editor/RpgPlaygroundBuilder.cs.meta
+ee82781e6cf58b1209f056db2050ee934d26d8b7f5cbef72bcb51fb95fbe068b  projects/Dog Knight_001/Assets/RPGPlayable/Editor.meta
+661b6bcd3a3ae553b3431786efb8237d10cab76b1957b630e32b043b92a729d9  projects/Dog Knight_001/Assets/RPGPlayable/Materials/Ground_Mat.mat
+030dbc8868dc03ba7661611da07777e5db6e1c10925369b24954c07082716631  projects/Dog Knight_001/Assets/RPGPlayable/Materials/Ground_Mat.mat.meta
+5156bfb4f741161d5f92e590dbcb2217b0bcc693b3a53c5b8a267b2c8e4b35a8  projects/Dog Knight_001/Assets/RPGPlayable/Materials.meta
+fc57e00ca0e827ce0c06cd01564db54ee79e79ce414c24b5526cc5fff97bc049  projects/Dog Knight_001/Assets/RPGPlayable/Prefabs/DogKnight_Enemy.prefab
+e34b8a6d982bd8fa956ffcf7b4a1e1f4e516f74e586d37134d035ea7735d702e  projects/Dog Knight_001/Assets/RPGPlayable/Prefabs/DogKnight_Enemy.prefab.meta
+633735559f7bc77a81cb69108089cdca1870a58cc8f24d896fc7dc12f499abaa  projects/Dog Knight_001/Assets/RPGPlayable/Prefabs/DogKnight_Player.prefab
+209a6daddfe9e737a122228ce7c3a822d58c28fe937ac1561d6810144525695f  projects/Dog Knight_001/Assets/RPGPlayable/Prefabs/DogKnight_Player.prefab.meta
+b3beef1975fa6c18881728d87ee34d543fc43f02250a1e87187b63fa4ecb512d  projects/Dog Knight_001/Assets/RPGPlayable/Prefabs.meta
+356f174a1155f171478c0a07a273fd7e0ef608a08891924fe6cf96b89112b036  projects/Dog Knight_001/Assets/RPGPlayable/Scenes/RPG_Demo.unity
+27aa532e00cfd849cbbc9f70b8e2c0affc8cd290e8706e6529b03765e795df75  projects/Dog Knight_001/Assets/RPGPlayable/Scenes/RPG_Demo.unity.meta
+e519ff8e9c2ba24da68455b69bc20ff62a0cc19a9d72e81466f47c3533f9de3c  projects/Dog Knight_001/Assets/RPGPlayable/Scenes.meta
+6276feb1f05c9e5c0190622e882dc0cdda59110779886712427e6d3ef79c4ab2  projects/Dog Knight_001/Assets/RPGPlayable/Scripts/RpgCameraRig.cs
+16200812afb3469334f63160aa8063bd04aeded7edaf305e897f8e3ddaf34e60  projects/Dog Knight_001/Assets/RPGPlayable/Scripts/RpgCameraRig.cs.meta
+e4ff0f1f0de2e9d95291cdc047f44bf63f01a9196e2c8b68a168a4e522d91acd  projects/Dog Knight_001/Assets/RPGPlayable/Scripts/RpgCharacter.cs
+e88c26f5c4270f862165d7baa0a22ed0b1f3aa4c382de14c8c5825f64302901c  projects/Dog Knight_001/Assets/RPGPlayable/Scripts/RpgCharacter.cs.meta
+0f0f2480cdc4e21849916838e36fa85705a6371421f3c09e84f74ddcdbbfcd60  projects/Dog Knight_001/Assets/RPGPlayable/Scripts/RpgEnemyAI.cs
+d215feec250ae49fa2905d8097f92ec68f3220ac9866b98e911718e8b7f5ed8b  projects/Dog Knight_001/Assets/RPGPlayable/Scripts/RpgEnemyAI.cs.meta
+555cae5fc61517ec4320680b054ebfe134b05cfea02e0b7b1972d485316c111e  projects/Dog Knight_001/Assets/RPGPlayable/Scripts/RpgHud.cs
+bda125faa63c5583c94756ff64bc4e358683f7fee9e2aacc2c324a29ab60c2be  projects/Dog Knight_001/Assets/RPGPlayable/Scripts/RpgHud.cs.meta
+963ed507f33200e818308dcbe2dc97bf1e731bdb072c9f25153e7e4786aaff0f  projects/Dog Knight_001/Assets/RPGPlayable/Scripts/RpgMaterialFixer.cs
+3eed753e560504b701aef52e4561ddcc4702f5d58baa1cccaf0a381d481e46f1  projects/Dog Knight_001/Assets/RPGPlayable/Scripts/RpgMaterialFixer.cs.meta
+082a0cfd79274c6ddecfe5c488a5a3b68307e89472dbf5b6f6dc59321fdb394d  projects/Dog Knight_001/Assets/RPGPlayable/Scripts/RpgPlayerInput.cs
+5a5eaa2caacf61b9e2bbe7ccc034fa5938db5b5651f65687dc85b9661dff85c3  projects/Dog Knight_001/Assets/RPGPlayable/Scripts/RpgPlayerInput.cs.meta
+462759b339ee687671e63b3acfed79b72cb6cc1b42d8d6c30f7ec43f089327a3  projects/Dog Knight_001/Assets/RPGPlayable/Scripts.meta
+af9d0f5d33ac25ad31b9e6e9910b9750f98b4c1ca8527de1cfd61650dd086a62  projects/Dog Knight_001/Assets/RPGPlayable.meta
+40c8887c83e8a3256763d6aef082698af3ea7b81f7cacddb1c02e7044436c57a  projects/Dog Knight_001/Assets/Scenes/SampleScene.unity
+aceab14f038dbd3a1778159772cd9e89d7d8188f9158f06c204a8912438d8c96  projects/Dog Knight_001/Assets/Scenes/SampleScene.unity.meta
+8995f5295a85b5d04906d47ad191541043b25358c9bcf7010e430858e2547676  projects/Dog Knight_001/Assets/Scenes.meta
+3ee50e7bf62f3cf3467ebef612bd25e95a663037e48cb2605a947ea6a13f7547  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/Attack01.anim
+b4aa8e8ec245a7688d75d6f83902a6ffb926194a2722f431824e10c9d434d6e5  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/Attack01.anim.meta
+ee762ad8b19bacd2afc5520125a0d9806890308c8a2e7755b7f999dcfbf6d1a7  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/Attack02.anim
+3e1abbf8f99189f29b5662de8291ac92e1c3558cef35844141db9ed8b8f55b5a  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/Attack02.anim.meta
+1d66efe23e74f34464352004985c21b816f3c745b50b177390a9e4ceecf4f9ba  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/Defend.anim
+2cd2efc16137a24c7f4984871ea5682f7913128573ca83adf019d6d10b886acc  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/Defend.anim.meta
+ef46dc78924c7beb7bd3109dce351fcedbf43c542d0d55568f34dd9fbb69ac62  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/Die.anim
+f9d4730705b4aea40e618a9e7079179c87a88e21f2a3fb92ac97dfe71ec17b8a  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/Die.anim.meta
+c637e5b808f31eec39379c6423cb4e5934d7d38251cdb2b678894b6c2652099d  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/DieRecover.anim
+595025c381140e223070ec202e6a9c249eacbaee2f8d37be627b230e31e64844  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/DieRecover.anim.meta
+56c6b957b4e25265b5f91779a71b700623c78a63031b61a8314a4dbe53812f85  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/Dizzy.anim
+ad9ef1e8b35ef8cb588950918078a97ea90ee4c19ed2e37ebbbc9ca68fa214f4  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/Dizzy.anim.meta
+fca2cdce2924bb72c40fcc61ddc0b65388c49dfbf9b25f3328f0791e575de65f  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/GetHit.anim
+8fa2b58165b510b6fce6ce6d8a0aea3f1021e24a7e0c837096bd717816d55d80  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/GetHit.anim.meta
+48cfca10a7335c7f4f0fb894c2d3a0db0cd33b4846cac523a5b4e18b62892fc1  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/Idle_Battle.anim
+efe693c0420601cd90d989009d0a1f2b05d1fc9de06f8f24ba8e2e829c350db7  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/Idle_Battle.anim.meta
+132d3d1e7307f826a8c89e0704b308bc02bfec423497916942978992a6ffec4f  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/RunForwardBattle.anim
+ec4c622dc7a308512b9e767550092834d612ebc6fde0a947cb223b7ea9a0c0f0  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/RunForwardBattle.anim.meta
+9aa1c34c3fbf7d9e2bfeef311b518b22d559bb059b0fd29136311b07c8b8f770  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/WalkForwardBattle.anim
+4dce0b12da8b74a85eedd7ccd7dc8718c1c564f9dd5a906e2855c2ad679bcc24  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations/WalkForwardBattle.anim.meta
+3efda97d0d423a968f93a73827ad31fcce2feaa9fbcc424e17daf817425270f8  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animations.meta
+0f135a4e684ebdc92966a562dbc15ddfc83be1fb96c593553f9f825749d33002  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animator/DogControl.controller
+3804140e4d88554de5b42010ddcb01a4b7b51ef6d369f4a47c2ef9f676a14719  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animator/DogControl.controller.meta
+7694964f0303459ec1f63794427699f682ef884026d55c5dd9dea548fa1b5052  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Animator.meta
+3654f4e413bcfd11c11967bfec485bd1a6865c9693ee335acda1d2f160dbd4d4  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Material/PBR.mat
+52e5c5f98be6a8d641ef16f40e43f0be56dfdd5e982e198544038af2664e2fed  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Material/PBR.mat.meta
+cd39e1d89c781930a4cb9d3705e40da7dda93f4f5d73e1d093de7c608cfc4993  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Material/Polyart.mat
+b85b89d47149f26f2411f140c8d796a978ee141a51b3790412b2295032b57b95  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Material/Polyart.mat.meta
+7d23b30860632087c9e017d1528630d618d767ab98429094ecabb3413098a206  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Material/Skybox_Mat.mat
+c4d0cb241b4688e308c7bb24415d81e30dfb2fbf28bb5a7c07792853ee8cacf5  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Material/Skybox_Mat.mat.meta
+72a4482a4e1784274ea084aa7ec295c1a083c2b0a88480edfe5815f0aebe845c  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Material/Stage.mat
+e5be32dc5f65b61c675c544bbeee333e9833f0c78108198620b2f27fe77ab0a2  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Material/Stage.mat.meta
+9899afe094cf712cf29d5e9462d700d575f0274886cccca4cb3bc85d7284fc9e  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Material.meta
+c22183a1449ab91d92956e47c748c87105eae87740aba9aa26e382b5a83015b3  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/DogPBR.fbx
+19f430d9c0e0913591276311567f431fc3e284e23e1424e775aedad58104f7fb  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/DogPBR.fbx.meta
+744272e9c05fbd0e031b15c3a56eb8983c97f95a4885a79852f43d6a4690ad39  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/DogPolyart.fbx
+c26be32edf3f4bd7729bdd7a09a133be06956390bbe715d66c6711ef7e9f2645  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/DogPolyart.fbx.meta
+c37ae0e8fef50ab4847d3fc5632a28b4c6ab6047d4d48b1f36003e7958c25a38  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/Shield.fbx
+2cdf971a4c4a1ce47c105e1720e2ed8f3cd5746a3edddeef34260fe0dfadb25f  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/Shield.fbx.meta
+3b41e3385706362bbf257992882ba06a661c1d1bfc9b126e2a10e1205bd0cf4b  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/ShieldPolyart.fbx
+2e92401c6bbaf4417a106155810ed6878a25ba757752a639d0fbd14f6efcbf22  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/ShieldPolyart.fbx.meta
+e5efb04956a5054ad0b3badd5f4d87a9d701a5a367014a39409b25f6e738513f  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/Stage.fbx
+007818622a852f16c99a11f9a1afd98fa27c1495d43f254cc267d915d8dc567b  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/Stage.fbx.meta
+e97cd22bdba587e817b4afcabbecd27992cad940d0d9ec1f2537692cb904d75e  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/Sword.fbx
+31ab439697901c8e5cd2f58bd248b0f93e6fdc6301cc2d7d2984fc2140e87577  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/Sword.fbx.meta
+274410a64ec7a73b0fe4e25f517dad616c8aa4845f6389a08a8f6a6892451fd6  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/SwordPolyart.fbx
+2b6537640b5da32f55124036a6341ee74d8d48122bb640cba2aaa8d7e2669676  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh/SwordPolyart.fbx.meta
+5562b369e35b37643516f4fba30db25a1a0b3f0f3160bc8eefe538d71afd4f93  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Mesh.meta
+608773d1133c69b66d0dcca6bedeb9866be1fa6c0bf85fd9533eaf4bf852411e  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Prefab/DogPBR.prefab
+45f2d527ed875d58113f9fed612c03e043f1efa5241d04a969a1d30f8882e8c4  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Prefab/DogPBR.prefab.meta
+6ad7a25ee104753de04c609a2e6555ad36664667d9afdc0a77bcc5cb802a9228  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Prefab/DogPolyart.prefab
+0a38ea48030826eb2a2489c4bc2aef6f5560bf6494f80510bc57ce2bfb1389d5  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Prefab/DogPolyart.prefab.meta
+95fd52b2c9fcc524a9c51c928e11cbbd8dd1d96fca1be6d13cfcd0b8d4e1cb9f  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Prefab.meta
+d2f1be7ee98227b03e6039b716db1b205b0d2202fb390ebd22fe40be0c311f64  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/promotion.jpg
+b9ee48854ac107ad45f7af5d4a8fea828e549766bbd3805702cd4b48060eedfd  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/promotion.jpg.meta
+b962cbb9bde0aadc0100bce68a807691b19cab4452a0261f039e3a6fa1988eb4  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Scene/Scene01.unity
+433cc2fdff140bd7c8431aea84a416d6e999d085312af964d84c1c61c530dc64  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Scene/Scene01.unity.meta
+122cc36a96e6f01ff8a845f5b4d3a7e8bb7cf457a817ad1fd38b565302091aba  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Scene/Scene01Settings.lighting
+53e86b9256d3ff58f8a2081700638b5cae42d013cb5d127dac5f96e7313d54da  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Scene/Scene01Settings.lighting.meta
+bd9dd2f6185578baa6407f872100f459df5b5e7393c9660921194de4a6c5d931  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Scene.meta
+28792f63381e7e67faf7a6276e55ad10373f5ccdd08bb6e24e58405988ab89df  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Texture/Albedo.png
+1ece1aeb2b4c8a2d594041ed7cd89ce1c205aac074ab18678d18d05b91fc089f  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Texture/Albedo.png.meta
+8a93b65b9b40ede9a323ade56d2b569604ed4c2f4fe8956fa7712072ed230e1d  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Texture/AO.png
+8df134ad63a6148820f59fc67afba3862b167c57a7f18ce59f293e57f9bbe7d8  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Texture/AO.png.meta
+3fd3594178af0ce765ae8a6075c7855bd82d9ebf8d2a2f0f77530a8d7ab7acb6  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Texture/MS.png
+9a64ae1fb8ca509c2ce5b5c2b802f5cbf499a9daf75d90b52f055c6708628723  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Texture/MS.png.meta
+c0775fc5a4d78a5a3422601d6c17515e4e52b0a31323590479010f1a59f04939  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Texture/Normal.png
+220c4ac5981278362a340ac0023fbad9317249ffef426d4a0c519794e9c82c5b  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Texture/Normal.png.meta
+37e58acd01220c03358c09dbb71102962a8bb61c83a4bcd5184e1a4f95f63e34  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Texture/StandardAlbedo.png
+7236acb8121091605b99703b7a905bd3426e10967b512b8538c9419ef5230a88  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Texture/StandardAlbedo.png.meta
+876cc0d9ba93a57b97b179e1e55f93096eae5df994c48017a1a1522043709197  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart/Texture.meta
+abd332ba6c4c48151ba39a892f9c977d6e583a778232112f312e3462f77c5221  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial/Dog Knight PBR Polyart.meta
+52a128386aee2936e7115d1dc2acc64ea807b4c83487959c09f93d8d81b0aad7  projects/Dog Knight_001/Assets/ThirdParty/RPGCoreTutorial.meta
+7b423d9ed96b59c6e3178459be0870343ce94369c6a4a2a55a2c7ecd1f065c1b  projects/Dog Knight_001/Assets/ThirdParty.meta
+4557947fc3ca0865539de01f57851cc7acb74fd618f7e39903c02dc74c25229f  projects/Dog Knight_001/Packages/manifest.json
+c184502fe42d6267fe4a365bdb1a5eda30671126c61f74dd76fd06c09d6d48a8  projects/Dog Knight_001/Packages/packages-lock.json
+f2ed914f70919b6434c647bd820850be731b408f0f0c31e3bf7f98c8cafb617f  projects/Dog Knight_001/ProjectSettings/AudioManager.asset
+40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623  projects/Dog Knight_001/ProjectSettings/ClusterInputManager.asset
+80ba5565beefddabba07863f19983c62409753fb36bff400fe36cf9a7db94690  projects/Dog Knight_001/ProjectSettings/DynamicsManager.asset
+8c5455c76a50f076ddb5b04a675efae1c75306e4fc4eacab0b9cf06618221820  projects/Dog Knight_001/ProjectSettings/EditorBuildSettings.asset
+705e5dde8b4ceb8147971b0c8f3781ebbe566a12b8e280379ee24f2bd9ad9474  projects/Dog Knight_001/ProjectSettings/EditorSettings.asset
+442894020eebc9cfeddc7b95f3e637fdcf033513a507e0fbe231a8e0e4f7d60b  projects/Dog Knight_001/ProjectSettings/GraphicsSettings.asset
+1fb1c30f8a1615cf9a4220be6d18a33eccd3a09cc4cd0a3c7cd0a38a7c083134  projects/Dog Knight_001/ProjectSettings/InputManager.asset
+1e8379a461b10ae09f3f696911088c16875d63e87ed5f2d95df9e1892703f9fd  projects/Dog Knight_001/ProjectSettings/MemorySettings.asset
+80106cfa7e6181a1928b142c075f3e510d527441e3d79bc83590e4ac91e7cd66  projects/Dog Knight_001/ProjectSettings/NavMeshAreas.asset
+a87b826416abd32ad232f34801f794004131009bae35571dc4cebbdda89cb9cd  projects/Dog Knight_001/ProjectSettings/PackageManagerSettings.asset
+a40f81b0dcc795e422f5ca0881fe7dad4e26cb8fdb33244a70f110835c1a8d44  projects/Dog Knight_001/ProjectSettings/Packages/com.unity.testtools.codecoverage/Settings.json
+d57a0fe55659c33879e8b70bc01c5ea9cdf082069dab649905c6c5138531e6eb  projects/Dog Knight_001/ProjectSettings/Physics2DSettings.asset
+29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c  projects/Dog Knight_001/ProjectSettings/PresetManager.asset
+19351b903b6f6c6def21e41e0ea6f0ab598f8306d95d4fa27a0a1c671aa40847  projects/Dog Knight_001/ProjectSettings/ProjectSettings.asset
+831ad29ca739f451f021c4a377e50e99af217e9872f21d6598a61e7206f9f743  projects/Dog Knight_001/ProjectSettings/ProjectVersion.txt
+2666fdbcc78de7e4b6d74fc5afd5ebaf573a2ae562677c1e13fcb7a0f19a95fc  projects/Dog Knight_001/ProjectSettings/QualitySettings.asset
+5baf593374ad67246277a435d8d0ded7167696eef6e05d2d245670e490625d8c  projects/Dog Knight_001/ProjectSettings/SceneTemplateSettings.json
+8e18b1c820e9c09e16bbd1f1b7842e9fb3b0158a0921b0964e0b8fa12c6e2c01  projects/Dog Knight_001/ProjectSettings/TagManager.asset
+1a83e54adbbda7c9f4851103a0c6ab7f6448a3343d4ea5b7620452fa08416ecd  projects/Dog Knight_001/ProjectSettings/TimeManager.asset
+5af4c69bb69f1d9dfbbc47b01eb6522e3ea41e672791e080a003c8deacae9ab5  projects/Dog Knight_001/ProjectSettings/UnityConnectSettings.asset
+e7bda45bf7a394745fee1316e6c71fa676004d591ad1f3aa247fd3e4ceb86071  projects/Dog Knight_001/ProjectSettings/VersionControlSettings.asset
+f066c6483919961332415ee64204f74fe52f38c02e82892eb02b7a5b2e381f0e  projects/Dog Knight_001/ProjectSettings/VFXManager.asset
+edd2beb4a2e388312b4b7da241aa51070434005d82c59363f1237dd2e567585f  projects/Dog Knight_001/ProjectSettings/XRSettings.asset
+abe5d0b5de9b0d567dcf546223006da9d7cea16605517c935c77f84d262531a2  projects/Dog Knight_001/UserSettings/EditorUserSettings.asset
+98cd5adb8f7ec55f3054460dad46aa483fd68cfcf596b9697f2c7f0cf4a6d896  projects/Dog Knight_001/UserSettings/Layouts/default-2022.dwlt
+44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a  projects/Dog Knight_001/UserSettings/Search.settings
+f24445f4481f74f7653a375e2f618e50d608b14fdacee794fcab51b8d447351c  projects/G-FlabyBirds/.vsconfig
+a83a170196e8ce35cd038923a0167a8b7934ab64dcd9cc0855ff02cc77845ff7  projects/G-FlabyBirds/Assets/7934d10503e74023a5b2681b73143ac5.jpeg~tplv-a9rns2rl98-ds_wm_1_5_dk.png
+6fc373342810377ca4cd6d81d45076ac98d155d887ffe4bcd5b42667d1617142  projects/G-FlabyBirds/Assets/7934d10503e74023a5b2681b73143ac5.jpeg~tplv-a9rns2rl98-ds_wm_1_5_dk.png.meta
+4f6292303d1b551a5db26dc36036a6a6b48f3cad77e80fbe47a84f02f7a71e1a  projects/G-FlabyBirds/Assets/Animation/groud.controller
+3df9e81e380894a0f16ef101ecb8b457f40ff142c971ffbc1fd2ae88429a6081  projects/G-FlabyBirds/Assets/Animation/groud.controller.meta
+7af4d08c631b17e554f3a9b1f70fc6fe8ed53ce0e55b624b4fa368d3b5403468  projects/G-FlabyBirds/Assets/Animation/ground_ani.anim
+b724c333284e23c618750412d70c7241610ae3094734f0dcdeb10b5bedacbc68  projects/G-FlabyBirds/Assets/Animation/ground_ani.anim.meta
+78536db7a912aaff8841ba231fc4b1bc220f79e504308291c668371051bdad7a  projects/G-FlabyBirds/Assets/Animation/Player.controller
+6d27600f64ffc90e2678f0a17fbc1a4ee6d9fbdb581af50e2cda550ce7407df3  projects/G-FlabyBirds/Assets/Animation/Player.controller.meta
+359e9e1b17657c9c3685416d2c494098dc40e0597d896da58fc8fe1e2bcc22f8  projects/G-FlabyBirds/Assets/Animation/Player_ani.anim
+d1d07d431dea8b96aee64d1f4682ee5e532b1ae8139a1bef8e49ac37564d55b3  projects/G-FlabyBirds/Assets/Animation/Player_ani.anim.meta
+c3f63370c80190167a6083a72e2c8799392badc6951f03d03751375fd6eaa0fd  projects/G-FlabyBirds/Assets/Animation/Player_fly.anim
+102041a7a5c3f6f0d59656f16311ad59b6f87ae662de52bcf763bbfef4b6e619  projects/G-FlabyBirds/Assets/Animation/Player_fly.anim.meta
+aa2b6e3696de7ea1a52127a466a8633b40d674d5383b7822d0abcb3083b00ffc  projects/G-FlabyBirds/Assets/Animation.meta
+d7eb93f4530fd565ee8925bf142c5b88eeb6200a225632ef7eef4a35bf8a49d3  projects/G-FlabyBirds/Assets/bg.png
+d53c4f60c5c1f02cabfba5fa8cc53721e6ddb2fe359000f7314101e1dd0647cd  projects/G-FlabyBirds/Assets/bg.png.meta
+33cabe5419b317eb90a139ad9efe93ab2c4e905c40d116ad29776794b1977403  projects/G-FlabyBirds/Assets/Bird body.png
+f8e606a2d017965dd7dbe9e21ec009e0ed6587216709f379845da73d2f65d350  projects/G-FlabyBirds/Assets/Bird body.png.meta
+bc597899dcdfe3f6aaf42c8daaff9e5b461b14e8dc5d1dbc57ef9a6f47288e36  projects/G-FlabyBirds/Assets/chibang1.png
+42b028eb94fa48e4508d54e137e94c1bb540cf4881fb3fc30de0bcee777b711d  projects/G-FlabyBirds/Assets/chibang1.png.meta
+55f523cdbd37aa14b0749c72d62564b157e7dda05ad44c0c71da7e3d4ad60b21  projects/G-FlabyBirds/Assets/chibang2.png
+69daa930168e8f223f31e3dca6a622e4b54af0deef048f2602c47f144a604cf8  projects/G-FlabyBirds/Assets/chibang2.png.meta
+f13dddc5ef2cc5a2b21e350ff9b0e593e2b739eb324b4b65a7e67a78c0552907  projects/G-FlabyBirds/Assets/groud.png
+477aa0b2dcda200e0e85869277adb564007a0590bf2fa08e4b0aa80dbbfb027c  projects/G-FlabyBirds/Assets/groud.png.meta
+47e6cf57ad7ad56a7bad1190b79d1559f46a3f5253a0e3af6b70c351c56e91e1  projects/G-FlabyBirds/Assets/Scenes/SampleScene.unity
+e7391ff924b7defdf30e0b0b235f8113618481c93f567e0c699c8895a9534579  projects/G-FlabyBirds/Assets/Scenes/SampleScene.unity.meta
+7d5124dc86402709cf4f1fa2b35035aee08721e79c644c183552923cd6eeaf15  projects/G-FlabyBirds/Assets/Scenes.meta
+f8ffb48d233e243f78f335d076f754fd27aad720d40bfcdaf98f20db952b811d  projects/G-FlabyBirds/Assets/Script/Button.cs
+5e12cc5282e2f924a11f3a9c892322e232d26d37f852ef2460b667f08e7aff92  projects/G-FlabyBirds/Assets/Script/Button.cs.meta
+12d5f5c2d0735fc858a830f4db99781026f7100d6a8de881c4abad3d3648c9f8  projects/G-FlabyBirds/Assets/Script/Game.cs
+a75f592d1e1f22ca9b0832a11477a685fb413fc0bbc41dcebb679bb1b9116c6e  projects/G-FlabyBirds/Assets/Script/Game.cs.meta
+fc3709d79eed78a7fb697e728e687a76741d9b5819021b8522c472672b626192  projects/G-FlabyBirds/Assets/Script.meta
+93d6d3ca8a7d8423b01faacd00fa3921fe055fb2187873653a925e4cc1af85c0  projects/G-FlabyBirds/Assets/TextMesh Pro/Documentation/TextMesh Pro User Guide 2016.pdf
+942ef57b7129d587bdee03541cc260cf55af7564d9d2d582ea11eacd3de278ca  projects/G-FlabyBirds/Assets/TextMesh Pro/Documentation/TextMesh Pro User Guide 2016.pdf.meta
+07a8d45855ad4e331c57cd451654a5a454b001ef9677b725b856810b7d58b77b  projects/G-FlabyBirds/Assets/TextMesh Pro/Documentation.meta
+2d2d50dedc217f2e0ac0ac86fbfdb8924e4a53522753e0f8f16f2a7b8c8e419a  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Anton OFL.txt
+b5a10dbed0d0eeb3a7656c173d866ea1f2b234653dc11a48fbc925598087fcd1  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Anton OFL.txt.meta
+d86f6a6f364ab85b0ab275f770355d9847bbe5feff040b55bb392e825c50b4bc  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Anton.ttf
+b532d182a0eda3a999ab33e5f40dfb4832f4755d275cbc1161742dc21cbe70da  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Anton.ttf.meta
+18b29dd9aa5a7bcdf57d57332ba65ef0eb1f90c09dbf348b473b6611bab4d2d1  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Bangers - OFL.txt
+4574163241b04e6a94a13c92cb786e9b2ff9177e9dea64a3e99c95161fe528ef  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Bangers - OFL.txt.meta
+321ffd247939d12810b05472fb87e2bdac3fb8fcb430d1817b934b3ad55caf40  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Bangers.ttf
+2c63489845beb43bfb1c242d3a311ac0a9a0c16d1c1e71741b77940f099db5fe  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Bangers.ttf.meta
+09c9c0e13ed67bf202a61057afb0b6e4feb4241e74561624a2ed6cf03307ec3c  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Electronic Highway Sign.TTF
+8935522851857fc12b1f49925b475aadcf72e5a16afbadc85372a28008e5dddf  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Electronic Highway Sign.TTF.meta
+36d79daa59517826275adb2e1615e49ac93528851c5516f5e7329bceaf0be792  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Oswald-Bold - OFL.txt
+d139bd7e51e1a565bc36d5db833768dceb69cd3f44e5cde6f51adc280e55ffc0  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Oswald-Bold - OFL.txt.meta
+fddd19f5a6d8e9f5ccf42fa3cb4542db815b05ba14c0b1cd00f484e6c1c431a1  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Oswald-Bold.ttf
+3b178c056217261cea5757dcfc6dc538ecf4c6ccb67e48a4aa5f9d85a091476e  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Oswald-Bold.ttf.meta
+7d0b991ee3e0be7af01ad7ea8cd2beea6c00a25e679a0226b6737f079aafff86  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Roboto-Bold.ttf
+38aeeacae30a7631034b81001bb7298a3265f8edce94dd4f9cb58afe50354fed  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts/Roboto-Bold.ttf.meta
+7465b3c8148c6da331f7b809b8a451b4e393490c711f9562159b324253ed3780  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Fonts.meta
+ebc8c340585ca7a518aff843b5c5c74d95fa846291de8dce2e8fb556f0983859  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Materials/Crate - Surface Shader Scene.mat
+2041d1ee1609048c3638f1d611d351e06148caa0686e3697a9de883af2188f7b  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Materials/Crate - Surface Shader Scene.mat.meta
+d7f4074708c0b83ce3e73bc4a8e2cc93f02302b97317337a11dafc0f691b6c79  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Materials/Ground - Logo Scene.mat
+c1390805b079c9e7f500a9d1e934a5578d51a1b34288058a4dd3e225ffd90e21  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Materials/Ground - Logo Scene.mat.meta
+5a08582af650eede69109141d56131179dc3246dab20ea9cdb475df208333b10  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Materials/Ground - Surface Shader Scene.mat
+2fd4df8d8d8bcc4c20ae6f02fc1028a3fe5e5c6277de856e60fa1d45219ee923  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Materials/Ground - Surface Shader Scene.mat.meta
+512d7928b723d288f69e4cbecfcc5bdbc29503f711536c7772525356fcb1188f  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Materials/Small Crate_diffuse.mat
+433f9db6a13fc0347e57574805f53625e7fe627c064ddfecbfb11964d7d264c4  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Materials/Small Crate_diffuse.mat.meta
+06c890adf936365d71fd0b415d0ecdb421d0b86f1050f9e5ec46e167550eb988  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Materials.meta
+8e49a094dd05df0060b49a714668957d3e26867498791edd836475b0b1c36d00  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Prefabs/Text Popup.prefab
+36d62361b7d236711e555a65c5d79787e9ee181ec832688eb710dbeba2edcbd5  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Prefabs/Text Popup.prefab.meta
+3396857b80ee1a4ac5c55e9ef022b65be8ef737699df19892ebc2d00212799f3  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Prefabs/TextMeshPro - Prefab 1.prefab
+ab7b74e875d61b2f13cd8e1801fc1fe758fdf66bff8bec77082e869f2031c677  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Prefabs/TextMeshPro - Prefab 1.prefab.meta
+46da6ce5f47a4a5ec4f37e27e509179f41d07d484309e4970c82f4191135deaa  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Prefabs/TextMeshPro - Prefab 2.prefab
+252a47ff1f2fa60c6d2bfee4a4dba6df2a1cddb99d48b58028533617f04caa47  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Prefabs/TextMeshPro - Prefab 2.prefab.meta
+71f2d1caa7a15f48f2667bcf7247f80d9b8b77e268d73194f531bdfc142d6946  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Prefabs.meta
+364e5cc1a41094e73de2861ffeccbd4521fef8eee2d9dbe775be1034221074b6  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Blue to Purple - Vertical.asset
+9b6e648d9aa42f50cfbd91e58b2de9bcf18e40c990a64444e9a948f73e3e0495  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Blue to Purple - Vertical.asset.meta
+2847d59896844029ba9868e3cceb3cbe965de6810ffdcff22807ca34657dc9c0  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Dark to Light Green - Vertical.asset
+b95947283933041fe7d501db70375348419ba6ee62b0e87dfd11abef3bd503b0  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Dark to Light Green - Vertical.asset.meta
+cd36765d6c276a209a823cd3f3fb599e93e1b9736ccd7d7028291383ab569b29  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Light to Dark Green - Vertical.asset
+6866ae9d579e30bbdc647555dc5c801c6cf44261ced2ca1b1afe6f5b664e7e14  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Light to Dark Green - Vertical.asset.meta
+f7153f57eee3cfaae12db51576c348577e29b06583d63c922dff1b27bd155929  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Yellow to Orange - Vertical.asset
+1e5388612701e1ca072d19053b1c1ca37eaf9c4c0c75893133b3c650ef24d15e  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Yellow to Orange - Vertical.asset.meta
+9ce552ea61975670ce37af068e256d726ae5bcc94a65eca60dd461f08c9c4b04  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets.meta
+e6becca5841f5f4351d14c00af76e26eaa324d7fff79950117563bf8d5555819  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Drop Shadow.mat
+b3460c01082846061280c21c58a0aba4b160e1fc65b74d063f3a010993c9aed0  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Drop Shadow.mat.meta
+aca1f8d8a23ac43aa0094e8f73ebc64a0db82ec32cf2c86d1988163f40d1c426  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Outline.mat
+748c8fd66e3bdf5f1b743efdb232a73335f7dd148b77c10eed36d2db008e0661  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Outline.mat.meta
+26e757964c9390a78510bbd64739bb25ab1cb03911cad2c454424e22d4787fd6  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Sunny Days.mat
+7a59e3c0f595d129e49af3e8c9864a3cf848b25bc0b5e724e9ba5616d3edf763  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Sunny Days.mat.meta
+3942bd22e68e126f1b0a8730e6947fbf386b565d7bd3ce43dc8308063fd4d56a  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF.asset
+221f85b87f5db42c5f2ca78e04f4924b855e4ea6818d8c988817604bedc84849  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF.asset.meta
+b506b76550fa402deef1f5d09ef7a70ae811e103797c884a2304aae26546326f  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF - Drop Shadow.mat
+2f863d1056e6985d2ac4127c251cc6b6f929e0689d61c7883c61e2c11ca54619  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF - Drop Shadow.mat.meta
+b0d5971eafef1fdf53246fcd6cbf767493d0d251f495ce5fe4dcb83d34774ea1  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF - Outline.mat
+f6359a71400c7f496bd0a40b71d6c2576ae429da72ac6d3fa90e7c0d527667c3  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF - Outline.mat.meta
+e75316746e0a0946a4b4db839c05bb25dfd130d31b955d7613116e1831b163f5  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF Glow.mat
+dbc98e8a91931e45fc228486e81731e8b2c5659c7b17e079c35b194070d6c955  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF Glow.mat.meta
+2ad848e2b2b4eb4e6590cdcd5551a10df04a78451c9f3e587f66d58dc7deac01  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF Logo.mat
+bedf7e755eaf9cd4940bf3a5f07fd6415416a27103f39bbb46080a31767fd03e  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF Logo.mat.meta
+7da95d1be088d3d20ac3507855c76a0e66ed6f0140f1fc501a308ecc45042d95  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF.asset
+bd8964e831bbffb4d4eb30ef635b48e97d0857cacc13ce4be5256e4946062e0f  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF.asset.meta
+d3e97b8b61b839702f2e862b4a7c684f2572d520063e55044ae6c5fbda16ef36  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Electronic Highway Sign SDF.asset
+e6001e47ce8d65f8b6a5acac9820e14cfba25f13bc8975afcb8cc236ba8c1b3d  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Electronic Highway Sign SDF.asset.meta
+b12d06bb62031709f4ba3cf125875ab5f580ff17099e505b355762effbebaaf4  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/LiberationSans SDF - Metalic Green.mat
+1e318205e72d49db86abd04f19c6e073ca7253fa985c171aa28a47d085045ec7  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/LiberationSans SDF - Metalic Green.mat.meta
+9bf0ef632fa609a465899a85d6791ae7a6e882f4330043a3f424bda15dff4225  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/LiberationSans SDF - Overlay.mat
+435ce4d8555d61c966222cf068580605d1815e2e4712d98bf3d9bc065bbe4d99  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/LiberationSans SDF - Overlay.mat.meta
+a25eb8647b1adf129a7a2b534bc0ea3d9136e8b4fa39da91591cce9e4f35b12f  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/LiberationSans SDF - Soft Mask.mat
+7bb03cbee9569994620a771befbaa3c9e2f653e38fb7eb75ace36fdd8258fdd6  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/LiberationSans SDF - Soft Mask.mat.meta
+252046531b8e2d76a2f6959257eb9c9f771742eca30db183432167f1110e4eee  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Oswald Bold SDF.asset
+8ab3bc38faba5853ade337c3e98d4d26dee8381f8917dbeaf0b21df03f7f25f4  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Oswald Bold SDF.asset.meta
+1028421fdd364fbefeda8e39b1484ebf3eddf83f09aca6cf3c6baca88c54e26a  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - Drop Shadow.mat
+09899ea2d7c4ee0e8f474e370ac31a23b58865a4b4a33a3a9367d54225212a00  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - Drop Shadow.mat.meta
+1ddb959948c15e062fa161014ef050ac85ae7881c9b30093d753d5e4f5687ae3  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - Surface.mat
+8591ccd16d4712346da600a43b0706d25c1ba0a0e907d272cd099b11a6407639  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - Surface.mat.meta
+0352a1b019afff074c007bc6338fbaa46f23fb7aacf6e069034a01e2820a7fc2  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF.asset
+f065dd4978f91dac25867c3d42fdfb037a1f77159872fb86edc148859fd09c58  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF.asset.meta
+dcd0b25055cc640c716db88753fd315dea594e6d92a98cd6d99867ef21d7472d  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials.meta
+bebe187d44d93cd9e164ecc01b89dd34ecc8f0591e2c5640c18abc0be7a87dc8  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Sprite Assets/Default Sprite Asset.asset
+0861757bcec3b9780088789c7e1575c19a4a47cff36778b729dce5a1b613828d  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Sprite Assets/Default Sprite Asset.asset.meta
+a328bb918959deef7877a91e1f7c5fc7418665bde6da3bbac86167408c9eb276  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Sprite Assets/DropCap Numbers.asset
+a828a1894c10bee3cbc339108d3a3f36479097dd70b1f902dd7730f39fa09eea  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Sprite Assets/DropCap Numbers.asset.meta
+095bc38b6fc21d8dd07bb48a3d56003fb4a15db29700faaf1fe43cb318719429  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources/Sprite Assets.meta
+216e16dbda0f1c52b4f570b9a3b7662b3af643f4896c9cf79b8ba2f685149928  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Resources.meta
+cdb80b42a580232c8d60f04e3c6d2cafbd2d99b57322a8a8b11008a1828d905e  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/01-  Single Line TextMesh Pro.unity
+c5d3d384d38fde30c5b9985f08ec65c87113656e148e03c51083f3d52c4e9b41  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/01-  Single Line TextMesh Pro.unity.meta
+317ec754c02a4eb508daf5c4a7f2329e18534ad4b9fd71cc8d6a33f468502685  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/02 - Multi-line TextMesh Pro.unity
+db92c746c08f62686e70f44b85c34ea755969070498a7392f190f5352ab65529  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/02 - Multi-line TextMesh Pro.unity.meta
+bd892ffa1a656548b15e5edde17c64c298988dac71336c17c32294554aff9a55  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/03 - Line Justification.unity
+9d450bc8bfda37a28730417514414a8e744faec1ba6803dc90256e4dfc6eefe7  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/03 - Line Justification.unity.meta
+0a01fb45fe50894c66c63c169b92aae766c4472f64cdae6b3eb986a00e7e25f9  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/04 - Word Wrapping.unity
+40518181cfb876cd4c681cb030de7d7119ce3856e7902f51d300ee5649f8f851  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/04 - Word Wrapping.unity.meta
+83da37c6865a7fa31a32c67d73616406768afc72d9aee23b6b2fc6168dbd3887  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/05 - Style Tags.unity
+8d72eb635358975ebba1cf0820a1e5f1a75c0f40182803f56410a028d5bcfb5c  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/05 - Style Tags.unity.meta
+737bfc9df61a0a0b57edcc55aae53778085e99d534886800f5498096c9f88f2a  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/06 - Extra Rich Text Examples.unity
+0954b7a59b9677c05aa7137f992e90581d76ccea3677f1f22f4447443e98845b  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/06 - Extra Rich Text Examples.unity.meta
+e4ae928851c690246ce2fdd39464869889f6c4228603a68db2af20f21dbd91b5  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/07 - Superscript & Subscript Example.unity
+34af12f0787c85a2deb836e104e25219b247873ed1df010dac828e06fa58ec43  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/07 - Superscript & Subscript Example.unity.meta
+05c6a6b85b52972b39cbb2eeb7aaee4b51793eeb1e627bdaeb5a21e7ca4802d4  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/08 - Improved Text Alignment.unity
+5d5c6e67288cf86894444f2877eb42c7db891e29ddcb6430ad825513908a8607  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/08 - Improved Text Alignment.unity.meta
+ec6ab2d9e38290113e795c1b86735b64fe6d775200a3ef9092e9a745ad6b3bf0  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/09 - Margin Tag Example.unity
+97c701985aa7430bd7a2a6df48c5a3ce9ac82d63679cf2c262158d255c5a4cb6  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/09 - Margin Tag Example.unity.meta
+d468902d557d03ae822e0b7ff2539b44c1a276c48d487a98163abcf4c5ca88ce  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/10 - Bullets & Numbered List Example.unity
+54dc9fb39dce9272f37c0d1ed4c7381402d5b0148a44b3fd78b7a056353dc0cf  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/10 - Bullets & Numbered List Example.unity.meta
+80010ddbda5e6b95f784abf21a58a5e90dfe41b5e525e2ae02c7c9c98cb7f9be  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/11 - The Style Tag.unity
+14728a276f6d23177630dbf7f6dff6c93e2b8e0a81a2261a5c12cd72bb5cbdbb  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/11 - The Style Tag.unity.meta
+353d0a20d06514b2a2325e6bb40d41bdf4f67e0702069ba88e88cedf53de969c  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/12 - Link Example.unity
+3629aa85c40d8f714ee124296d7030fe0fb48ff5590972c27cddc7cca23f63aa  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/12 - Link Example.unity.meta
+2860f48cec243dd323d7608ced821d9f48cfdc3012fbe6df74b4523b3f92829d  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/12a - Text Interactions.unity
+3946c8c5631ff10bf8c8e888b12f785f5ad614b3d39c6ba62e0811ca56e88a55  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/12a - Text Interactions.unity.meta
+be93ce1673df9882b08c46468079bcf5b1b2701c0f30cee8769117a177f2c4cd  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/13 - Soft Hyphenation.unity
+2c3c2268402cd021aba01ae4d0646b327bf2e5d0a6e227dbeec874f13099d1e7  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/13 - Soft Hyphenation.unity.meta
+8893d1091228960c45ecc650a6f1a75a3e691319b3f9052b54126aaf77cd01bc  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/14 - Multi Font & Sprites.unity
+af7ba34acfbe9bf30adf42156b0ea6c237284ebb016088c49cafe32ebbdebfd8  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/14 - Multi Font & Sprites.unity.meta
+530947500e5ba5c6d173ee7efcf5c0854d7fa1dda030f7bf21a85b43c182364a  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/15 - Inline Graphics & Sprites.unity
+370db9213928264929b4555a0850de1a4a62639bf9b1eda3b74f74cc3881b462  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/15 - Inline Graphics & Sprites.unity.meta
+4246dd769fe6c6fbc5bef742e8e57e0cc906539867cdfa9ae61706cc65486b31  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/16 - Linked text overflow mode example.unity
+d375b55baa669ecc6796bfb9802e588cae2daf2135a3ac6cc090d90013f21abc  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/16 - Linked text overflow mode example.unity.meta
+ca97ddbaae007aed4a31083590f6a2c4bb758bbc608f0d84409a9149301b7612  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/17 - Old Computer Terminal.unity
+ea65e53cb4e8f997cd2879759bb8a2a350085c088306cdd430f5eb29f92ab4b4  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/17 - Old Computer Terminal.unity.meta
+8aa2e52132a0d83bd1fb2a58604334b75700bf51a47b31136212c607cecaf515  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/18 - ScrollRect & Masking & Layout.unity
+88a010e5bfe7fc234bba388c2aea8a625f878696499fe01d4a09580c1608d296  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/18 - ScrollRect & Masking & Layout.unity.meta
+349c3c87b99d67c912daab798392404603970eacb87dee2f3cea712cbd7a21b8  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/19 - Masking Texture & Soft Mask.unity
+cb2b204bb732892865dad17182bc04fda73e852e87048b93260b756b180ecd3c  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/19 - Masking Texture & Soft Mask.unity.meta
+97a7bfb9ec437c5931e288ba8a635f6838ad12b51ca04447fe8c40481fc7c6a2  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/20 - Input Field with Scrollbar.unity
+7f9eb969414a9226429679f1f4b4c2e41c56b2bdf51cbc3211f01e63a42c132b  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/20 - Input Field with Scrollbar.unity.meta
+237c42e7460f753dad428fc6a52a175c48e85a462acf7eec70e654840c57a46f  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/21 - Script Example.unity
+6ec97cdb774a36d3663eba9fd8306887c71942e97b6951e0028ea186c74ddfc2  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/21 - Script Example.unity.meta
+7a79a85bc46a80489a62838e70a80f7bf90086836f2a5c828b0b7ec47530693a  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/22 - Basic Scripting Example.unity
+b2c49accf2716dba928ef8062a3f0fd66f2434729e9aeb0df9ee002453a6e5dd  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/22 - Basic Scripting Example.unity.meta
+82254ebd51a288a14af09d5b15cdbf7150cdabc1938daead04a1cd4419bd0808  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/23 - Animating Vertex Attributes.unity
+f66bdca94b213dc1ef51e8e4230911d174806ff0f799f7b6907d4eb497b92925  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/23 - Animating Vertex Attributes.unity.meta
+ab9a5656b3914249c0e806b2ca7f8349f38eb2b51e5910b182148e0effc4376d  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/24 - Surface Shader Example.unity
+e0f69ee2625921b175262a754d22ded5afb9f1f384ce433ae2e8764ccd8ba26e  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/24 - Surface Shader Example.unity.meta
+2d79de75b0f4ffe3e0475337d140c52c24451ba2d7d23b2142daff275e781f4e  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/25 - Sunny Days Example.unity
+b43956cc3b250d41d077275485117d0c42826fb68cd0db873713bb94b3556d1a  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/25 - Sunny Days Example.unity.meta
+ee4ae9adad47b9f739e13e939febdb9f7e43b558c2d7227cb17375e410a314e2  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/26 - Dropdown Placeholder Example.unity
+bbc0ec4c691d6a2ef417c3600d6f760ccdf1496fc660e0c8a05afd686970db83  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/26 - Dropdown Placeholder Example.unity.meta
+fcb878e08ccd7df8361b9cb1a0c86fcf9d72547c3904b1d9247bd6bc9d5243d1  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/Benchmark (Floating Text).unity
+be1da996238cf37f42e1f453e4391bf6690fe87b1d98217ba67da5e363a92a65  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes/Benchmark (Floating Text).unity.meta
+0d31f4602648ffe7aeabe7388235fd0f1ad01f30dae35d8421929d02235b7587  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scenes.meta
+3c61167c0eab6c7bd295c2ff7c36777c89ffcbc453af8d6580236a6aabc0757d  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01.cs
+4bbf1250e079a2d6debf0e0500d1d405a98b1ae16f8f427913e0c7d8cac17d6e  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01.cs.meta
+99c88ada7f9cda09c0bb6d6deaaabc3b66845550f61d4fb41745005761cff298  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01_UGUI.cs
+606008cee33b68171e2c51b240a2c7d181860d2d59a931e96d2e14f7287e2de2  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01_UGUI.cs.meta
+e89e3ed0038c306fe7e4dcdaaf9d7931097c32493b34622877e4d53a6eef03a5  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark02.cs
+2d82acd844e4ffab19c49e87abf777d424adc91a360c3c5023b204fcc13a105b  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark02.cs.meta
+31ac73ac6a23a98c7e8ea480aa09c5abdb8ac8598a3de68b6933df7ea16c3d66  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark03.cs
+d4d9c6e26626ccb8c351c5e88a587edc2d9a283ef79cb6db7ce1fad3c9413296  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark03.cs.meta
+840c386820d5037e1f4cfc85a34b7348581566704076ca304be72ab672c70787  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark04.cs
+bdd72314da401c0c71d8d604bc211f08671baa1a44b698714ccfbf423866c328  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark04.cs.meta
+76575f9a696f7400c5a3c78e7b5b5ee540de2dacf691dcd322f63be00c4520fa  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/CameraController.cs
+e528828d96bd45a20345eb32ef518209cdbace4254cf167c6112ca80aef5d1a5  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/CameraController.cs.meta
+14479ee971d6b8eceae82e9eb9c03389df611a825051df6e2b10e53a60ae1c9f  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/ChatController.cs
+887534736fcf5fc4b985c58f566de299a3418794364807723e69343d7040f99f  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/ChatController.cs.meta
+e163035bc080b98e90ef130abc969e8cefa32a630783650e68e724316b359332  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/DropdownSample.cs
+711d845331b6174ee6e65f377ebafbef78b909b92c91996092b9b2cdd4fea3f7  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/DropdownSample.cs.meta
+5e1a229404d5a5ed0fbe6b7481f0337f2fc1fe8352a1cb70477de2c0af81fffa  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/EnvMapAnimator.cs
+c1c631e87b7681d2b7a3d3f6bc1436beb1c87d6833ee591014629afabb613df9  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/EnvMapAnimator.cs.meta
+ff61da5bf98d6b797aa6c99d0ed59928153271dc71f63b2deb3bdb7715e4d5a9  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/ObjectSpin.cs
+8b0af4b06fd87aebfae368d0d0ac83548b608061f0b7dd54b295e8815236634f  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/ObjectSpin.cs.meta
+ede5388968001b879abe9bfeac8d87ed0905e301a4a789a301726257685513a3  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/ShaderPropAnimator.cs
+312f06f737ae9b769c49e396f09208e5bb86abe76bfaac57b4b00e1992526fd8  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/ShaderPropAnimator.cs.meta
+4d13b6a4af5b35897cf73e0164d4069e2c1f5328ecb53b0d6713b22546b0624f  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/SimpleScript.cs
+e668710db8277599b55e81d89ff6e0cb89df28ad5eddf964433616c697d2b639  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/SimpleScript.cs.meta
+c9e6d50712b15ece9a7874026c2085b26c90f52d85de10202e8b36e3fea4f7e9  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/SkewTextExample.cs
+0d8881cdffe930f83812cc151a7b697af2179601437d383ba18b1b589059f81a  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/SkewTextExample.cs.meta
+6d2e0e4fd557486ff1652ff2a6404312dc49ada59632563fc98c9b95d85fff7a  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TeleType.cs
+d280daf4594ac90c2baabf55c160afcd2368e710d95672300cdf8eb310b38897  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TeleType.cs.meta
+96d0c388d9f8742b63a924114947d3d6737f2dc558b527cd4e9bf88ad36f1631  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TextConsoleSimulator.cs
+4c73ebbc4fc69615eeaf18f4f8c6a50c867e5f9066acec3d18f5d98ab1642d8d  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TextConsoleSimulator.cs.meta
+b31384607c78e1b71c8773b0162f9e8c4c299d7f7baaab04ccd773039c79861a  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshProFloatingText.cs
+2c6b4bd0ca3e9a029e349da4446d3b2569a085f540446577310f8bceee26fbb3  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshProFloatingText.cs.meta
+f4b25e169766fad6769f11526dbaaffb259731c2a2e5279bbee8ed4152384036  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshSpawner.cs
+171e9687c4c1b16141a84617096706927bcd34afd43d82cf7e920df2112b417e  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshSpawner.cs.meta
+f6c9a606954beebc086b45d6997f89de40a29fcc35584fbbd2818d4a7a7e3c67  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_DigitValidator.cs
+1aa61975478366b8bad6f15e6be1397de331d9ce73c46b9c92f1df8e8e8b2bea  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_DigitValidator.cs.meta
+3a61c0f7256d8fbeb739f25e5c1627dcf6b6517158eef38c5fa450c688201ffa  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_ExampleScript_01.cs
+ff5ab2aecc8a43ac24394f2896a0a7cc4bc941f08db598854390c8336f68c168  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_ExampleScript_01.cs.meta
+d9fbdf75fd2e62d887150ce6f29fefb2d32b199588649c835567fd3aa97bb82b  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_FrameRateCounter.cs
+437a6e5f2ec3123f9ef49b833249073c5f70c815c776c19f09cabbb5342927a6  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_FrameRateCounter.cs.meta
+db98aef0ef8c1ad063aee3fd316c6d7137a783371003c0339ba9ffec25157a17  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_PhoneNumberValidator.cs
+4d1c09234431dc78c787aef9af51eae9de5f96134e6e644e415127781df38cd2  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_PhoneNumberValidator.cs.meta
+b59f9d1c7fddffaeec2b2523c338cc32d4c40c18fa8dd7f540b6e3b22a3f36e5  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventCheck.cs
+2d1d12e5b8072cffdd92fd947dda5cb231e30b4760c532718859cc9677a3e41d  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventCheck.cs.meta
+07e23509a862c25cf32cc3a84afeabcd8d79f6662f680405654aa1d905d9fbe8  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventHandler.cs
+aa8b937e39741acd2244a98c30814a26d242064c982b2f33f3178ea16abbc62b  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventHandler.cs.meta
+cd8f39066cf3c6835e1b61503b06ef7a3fd409437baa2e5569ec27a02ea408c4  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextInfoDebugTool.cs
+55562ed20412699c10b1b1b38b63029f2bc155bec4c00d959f376edf6090a347  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextInfoDebugTool.cs.meta
+e9c85049e2db34237663df431af7685b6c527554aadae03d01e5b999702a7948  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_A.cs
+35772983e31f857570a4e6c7f2924df75c4d0db6a27ca01ff216467e9b1db9d9  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_A.cs.meta
+6e93b8e1eb4ff438c24e35ab0bf80b2ee4ab65a2d8c10f93f387e64f415d425b  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_B.cs
+23cb3b2b5c3bdc479e9c9f1bee5989ce7cab6852cc954c6bce2972fda74fb601  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_B.cs.meta
+d2f2ab0090772da36b7759783de6fbf225dad51fc40d4d7b06f82e6a8be27d2f  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_UiFrameRateCounter.cs
+f856ca9c55317f4a730bb9b55ee5abc6b94e92a090b64e96af4e253356ba497b  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_UiFrameRateCounter.cs.meta
+03933725d53aa925c5f55f7c831a88ceb28b78bc38aff5736bc06e2716e6d7ca  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMPro_InstructionOverlay.cs
+ee275331813e05b969701bcea6c903913d41eefebf14cf927e65c8ab84888722  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/TMPro_InstructionOverlay.cs.meta
+b7ab939290ed6e64ef779d91925fa44edea787a5fd73bfd784466f22f53ceb6c  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/VertexColorCycler.cs
+07afcec3cf8aac169b7d9547b88545216556e981e705fe53e5e5f6e2c950835d  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/VertexColorCycler.cs.meta
+4e934def3bee0a2806572824cb7007efcb05f9b1082a24400e35d4de209d8506  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/VertexJitter.cs
+a0de5a2634598a37509b0c75500807440fd3dbe6dd2fbb28d2654ec50324db66  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/VertexJitter.cs.meta
+3e9b5d4c3ccaa63663098964a33bd3640e4e67e61e4dda00dc90dc047d67f339  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeA.cs
+c0bac9fc94b5b3acd3369b7e866f3e60dd8b8025fd47b8db79df62e05be3525f  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeA.cs.meta
+6162673abf5de78d60b478dc1572b92b6108162390f4b37886afa52f66a7a613  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeB.cs
+a9951fa0f99be560a68a5bfe6f512d164d7d423f292c2ade28dc3aa2f7f04d65  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeB.cs.meta
+921eff16d54ea819c0741acd9cb3d0f53d79d42d593aab7cad6f0aa93f20a16c  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/VertexZoom.cs
+9a710ddb5f3a80b7c6252376ba1d387f2ec74afcf9ef04fc3f75b678584f6544  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/VertexZoom.cs.meta
+71b9808aca4e1c6ba124152a48c4eea1e10fc0ff7a66de5ef2ab26561123cbfe  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/WarpTextExample.cs
+9311e7b22a36417d3cf38ab5f55d0e12fd8241016a5c39f04bf39f0350df0553  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts/WarpTextExample.cs.meta
+8f5e4474ea44651852c1d63ba0d678d8e86ccdfafb99045b63d6469850be4505  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Scripts.meta
+f0ed23200980b5dfc4115a3ea99d26706d06a00f4946e4ccc01b83950456201b  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Sprites/Default Sprites.png
+65c002b99d50ce15e91707e99991c794ed3c15cb95387646de7ece7f0df305f9  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Sprites/Default Sprites.png.meta
+a8da6e26a9dd8789a9d55d80636e4955ddd2c8ce5388cb0344eef52029eca106  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Sprites/DropCap Numbers.psd
+e440592fb43d3a59fa232bc51160ea52e6df1aa2783c175c7423ee3c33792bcb  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Sprites/DropCap Numbers.psd.meta
+12dac607ac5b4d150dbd7054b5c584fe76c256e9bd6b8b20dd1a9259118e3f9c  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Sprites.meta
+7d21ed4aeaed1db486303adb34f3687f2ec9bdac1167cbb1d4cb9bc0974cfdb8  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Brushed Metal 3.jpg
+4ebd4856b876f11c04ea0b5b6d5e81f6bfd76cb19bd68f5509f582551e89fba5  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Brushed Metal 3.jpg.meta
+d9c5332cbdaeacae60a48e31ebdd565cb93545605193ba7d5aa4e2f5ac92d6d5  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Floor Cement.jpg
+974258c4e79b6e687dc66590acdb5652f0a1b9b92d1f08c4b80ef738a1584e8a  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Floor Cement.jpg.meta
+17cac82ba5118e5f057461eb8f5c85126c57a7186a41f62c95cca6203ff4d245  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Floor Tiles 1 - diffuse.jpg
+279150a2babfcddffb3c556cfabbab618562e3d8a4ecd59dbeadba09a4455755  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Floor Tiles 1 - diffuse.jpg.meta
+dcdb715f73dda61219860185eccc1a6bd81fbeacc171d7bf2a5f766f8eea8e0c  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Fruit Jelly (B&W).jpg
+7748d768ccad1f22073edb454ba433027b89938e2073d4f165b3e3d5fcd69295  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Fruit Jelly (B&W).jpg.meta
+51735b2a99f9d6baae14b01cf2e01fa1aeef69c9a95553b73bdea5a8957a19a7  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Diagonal (Color).jpg
+bcf5c8ce570d1978154396557a1769d41877876624f81117c510de129bfa42ae  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Diagonal (Color).jpg.meta
+b2099f0fd08520b82fefb8e4e37dfdaefd283cf4aedb074d11dcfdd9841f24f1  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Horizontal (Color).jpg
+8dcacdd853bcd5cdebe1dc91793a35f6f690f670ba4cd026819e9946aabe44f6  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Horizontal (Color).jpg.meta
+d9d7ab2c8d016b29574b13607e0579983d13b3377a6a3a330b945c5f07adc059  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Vertical (Color).jpg
+4748489313248ad50705f19ed24705f025b6710e41ed7e73865e878be01a27f3  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Vertical (Color).jpg.meta
+62c198307c982df2e7fecc53cfb5d932ffad8f1056f046448619c6f314dac249  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Mask Zig-n-Zag.psd
+a7c638c42960b504201dc4db0d71b204b425a63d20b6ae22d941eaab796de07e  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Mask Zig-n-Zag.psd.meta
+79d17105e2a4ba39880b0092d6792d985c380789047fd0459e1af099ccf8521d  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Small Crate_diffuse.jpg
+f85c2c8dd12ffd36fc13afedc4de7c1673bd0fc1a8245d3977439a4268d7f6cc  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Small Crate_diffuse.jpg.meta
+432295d5fef530c8927b80cfb1b33ee58d1b6060237df82a0cc460e784074460  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Small Crate_normal.jpg
+66f5dd9834ac51c3d48078f9d81efac7003913955ef2fe7eb85ddad448f77007  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Small Crate_normal.jpg.meta
+ab6536daf74188dfc075d65f5d85aca9efeaead7f03b905514e53076d854f365  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Sunny Days - Seamless.jpg
+596e19b10e94d98699ccf3f49fd1efa8a36dbaa87e94d5dce20f73579e046dde  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Sunny Days - Seamless.jpg.meta
+a1cee03c0ad0d42b302819e32c87651c946583a1f9c755b421a6a438f593bb67  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Text Overflow - Linked Text Image 1.png
+fd52dc7264a3f97437b771338a376bb1d5fd6f545ec670eadc3ffb54bb12629b  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Text Overflow - Linked Text Image 1.png.meta
+6085a191a9981df78a26f7218bc051fd113430674b545f0889dd757e87df0941  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Text Overflow - Linked Text UI Screenshot.png
+25ec536ff14a39d265e6ce047e25acb1d89c8d57ddf037f7966b748ebd020b17  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Text Overflow - Linked Text UI Screenshot.png.meta
+9146c89277cda5a0a4c5b00e7c9ff089b3486af113c09a5a3bfaefd103ed7e01  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Circle.psd
+975746b6c0cb2150cbb7ec6a28e119b4efdb5977773c02d316310c149a74dc71  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Circle.psd.meta
+9dd31b2053ce4f178d014a87e70ad1d829229aaf486aa9607c7ba8370b1f631e  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Diagonal.psd
+b7f3d0734fdde1454999af1b43dae45c5f8f0550d1cd144b41eafe1bd299c888  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Diagonal.psd.meta
+6cdbce6a3732ce075694a0b18630847b9df8c96ce73cbbbe7154a5dfb2660f23  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Radial Double.psd
+44ccd8f153d82ed5600ff784ab3b5dbe795c2f0541ed86df9bc635e33dac3787  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Radial Double.psd.meta
+e014157602c4e690f54c01f221b15d2c428f8131dce86ce0fc21ba5c6ad9495d  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Radial Quad.psd
+95530e983aae4ca42d6fe3a82053b8db3a10fd9b7f8ab672bd43aaa7ffe4c6da  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Radial Quad.psd.meta
+bff86b21b02132e38e58f03e107f74095216d9bc5fbb4a05c25c5b87165c477c  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras/Textures.meta
+b660b2e4da9688bfe55c6455d3ebdfae911a3e52edcf5306071a7a9cb06aa3c8  projects/G-FlabyBirds/Assets/TextMesh Pro/Examples & Extras.meta
+37f8552e9a874ec10710dc0ede6a9adf168e6609fbd02a507f35629373b85a48  projects/G-FlabyBirds/Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt
+5dbec32c014c17d94674af5f1494d49b42ba00edd50397f895f088c868ccbf86  projects/G-FlabyBirds/Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt.meta
+e5b0af421ea2bfbc1ac8d251d647268087ae82786234c57f757d1f0b90fa8b49  projects/G-FlabyBirds/Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+e2e35a015703584fb119355fa02631764d111c3e112d32519801d46bd697b596  projects/G-FlabyBirds/Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta
+11e80153fa39b86efadb8917ecde12a0402fe0729f2c88f6f8d1999f3fb04748  projects/G-FlabyBirds/Assets/TextMesh Pro/Fonts.meta
+b6b65c34e4907dd3006c2217fc8a4cef81b6da24df0a3de8e2288199eb6c5a9d  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat
+ef2eee63b288d47823da38109e3e8c879f4717a82dc662ac2d5e2460dacde698  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat.meta
+987080d5ba86073a553111d8e0d4911f79b81a88d29f187675399dead1615937  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+d6d86504040cf6e736767fda9bdef494afb06d5304384243e2dd703eba3a4a3d  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset.meta
+25874340976d40e9f9e8abf731b7f32e5a478541dead9288140bd60c7a3287d9  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat
+a8cf0ee9888a163e892368b4660b9c62a7375e7f8afdb8ee02e5c91ca1cdb355  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat.meta
+8345f487b50ee409bd4c8a5a4000f84b91c548389fef9382fb513b568500e00b  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+37233890984555987cb585551bc885069f2849a9b0d1c2191af073b9376aa10f  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset.meta
+8917470a9265beb1ef55a28c6a3718eb12ec8004554499998cc345056247995f  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Fonts & Materials.meta
+3a73e5ffe2510756dd3c2e982fdc1218b4be82c6e21abde88070d6860e1bc8e6  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt
+d5a86d8b7db6aa3ca6f4a63750eb94e0c42a64909b47d8c6c6f2565845534490  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt.meta
+62d3f4d5f64aaf885692d2d13a8313f6918e6e4c5aeb3990a43f614652bfd89c  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt
+6a925814d5e251a0ced6de210db2bacf2de29b4f0dc2991e85c908632e9565e4  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt.meta
+155fff99f467baa93dd2d0886df466bd242cd5e3c8c60c9d43e9cdad269f7f54  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset
+097525b164260b0fb34b4e0c73b3187c693f4dfe2991f475b5b416dbf07dfbbc  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset.meta
+5605affac803b81f876f35577f075c9b7e5ea73cf812fdfcc74277bf0f40140e  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Sprite Assets.meta
+01222ac025a1f5b90f3f129eee7bfac7fb05223a1edd84aecf2171ec34b10708  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset
+b832663ca09ec7af8c8e816fd91a718b2af6c21ab4f126fa818871ad53bce763  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset.meta
+1fdf0423552f46284fb97894f36adcd34d32e595aaf5c7cf1ce38a2349faaf89  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/Style Sheets.meta
+a699a043195b71622df343e8c353312cdfdc49c4b8c7043eb14584c34451991c  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/TMP Settings.asset
+a65193b095ec3606789a3191751a837704cf52d4f461993ae7903024c6d43f45  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources/TMP Settings.asset.meta
+167448559db07c9857b206a0f5a0aedcd6a6dad900d618b35b0702d636573805  projects/G-FlabyBirds/Assets/TextMesh Pro/Resources.meta
+f45e54dd8d92ae0702621bfc3aaaedac7f9c2509dcb84f721c11aa257171d523  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader
+91be1d5618a7da33c878e20cf2be3e13b897d4976c70bde0cda7a67dbd502cd2  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta
+86216818723945b88960d3958e744cf7a2433eb306f4f6bfba84f1f09320a25e  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader
+7430f3e97ae1b46f34e1ca75508705bb7b944307c41dc568ea728011f327086d  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader.meta
+05b182e4a8eefe246a83b8065a38f47524e9492128ea0c5a0f1bafc28cc59974  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader
+3d462e6f8ba57f45dc5e6000020db066c36ed5a1a24f74f749727812373c2325  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader.meta
+5d014fd30168464ef417514fdc25d19b15ce5705dc352bc7f9703c95008f6dd0  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader
+fb8fc84b612e19c169cdf3596195b416e68d227a8987a0eaa90d8c137fb69797  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader.meta
+699f0e1291b37a9103fcf5059f44eca257cc63f02728939046311b431e804039  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader
+bea74d576f181a8bb04b8cf02eedd0136540325ecb2824928a3aa52c75adcb13  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader.meta
+c11c36263a42ec618251c21d1f9b5f2e9df5f0f21f10f82ab6b4388913f7aed7  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader
+3744d078f9a8b6d3c5d9bca51e43f9223544fcafaf9396e121f49ea84a0609d3  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader.meta
+b2f29604a41934625338b7d1e6bd37fe008366f98932ac49f026dec16fd465d0  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader
+1eeca1536c7506f79d4d877b866a5fb88db8f402634e091b6d78aa9d21c9d18b  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader.meta
+598b92ea8c4d65802c9273bec594786b8ca896013afaf8f31e2c973518f293b1  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader
+e3412891b9306b017e60cba4ae4f6d258ee8b161d986dcde9cefb3d60345514d  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader.meta
+970db4b1e73b8289c1dd56cff60877f426b49c9682620b2d14da6cd70b64cb9c  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader
+f2112f50c72762d4e6731391495ea11f76975d677b698e9bcfdd38275ea18f9d  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta
+79b6e02dbdf65168f2bd81e1a41966ab492bf473be8ba7abd659ab8876c781b1  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader
+95aa060f371ee503a22c0a0b018e029c0328bd82b9317feaa784432b0a787343  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader.meta
+a1ec7f5beb83b6c2f00570246f542cc3c9d12516e69b4a2c39d58675b5b76d15  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader
+42439f5ac7491998f562e8ede73d64c3512953eb99fb1b49e833f5d9999a7660  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader.meta
+bbae422625f31bfa560ac5ce44c402fafd16dba55d496c6279ca985b652b58bf  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF.shader
+0897fb06d170043fffa2d28783b347bbaee87a3f09f08374ca44b2c3848697d6  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_SDF.shader.meta
+c5d35f56a73324cf1639a4b9b0650a7412230bacaa9b0fdd4ee34f437a9b3f31  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_Sprite.shader
+9609584c5249687f3765f0018a93dfd6445c7e35d5aee4e87556f111c8852819  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMP_Sprite.shader.meta
+14edb7d7b88caf2b82cae68200abe895e5b5b3474c3fffbf0e9b4b09a4e2467e  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMPro.cginc
+277459ef190430ad8e4ceb2bb38a8895d11fbbe6c2b2672e818ff970cb59efed  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMPro.cginc.meta
+31aa22debdf974d1dc73e90b7feadf7f2e37ad60cf6f9f9e54a6adc71cd792b5  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc
+2e16fa15ef884a60a402d8b696f8b09e5315cbb468ba223d256030c7fe2b0667  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc.meta
+26c70831a9bdd6a56a37ec1e2358929453d66a064d10a61da49a1d4b05280e06  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc
+edace33591894d86d9a4144466fb3606e538d3341030fe22f908551755120ea5  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta
+434adb97dfcd9d5772fc11bb3a76f36af13614a664aca840ebcbf635e6e2df24  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc
+247746f3a4e39dd24d1ad99e4fae03ae8976586307948b2846529a876dcb0a63  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc.meta
+c109eb7e331affedb377f7051df3d4881f8529b65f9593234585713e6e94ed30  projects/G-FlabyBirds/Assets/TextMesh Pro/Shaders.meta
+095907d2631301d08dbff9388fc0c278904fd86e18ba76bb0d401a790ade8f83  projects/G-FlabyBirds/Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt
+9fffc8ac513116b8ac394d86d81ca9ac4ec52ee92c63c114d355808384ea16fc  projects/G-FlabyBirds/Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt.meta
+fa35c4a1b7cfc12e872bcba7d0d20702077a5478472b87d619b2c72bf5bb48d0  projects/G-FlabyBirds/Assets/TextMesh Pro/Sprites/EmojiOne.json
+ac2c551b5bc7f7d636d54ded634dfc3493e249567283b2efc06d1299f9360061  projects/G-FlabyBirds/Assets/TextMesh Pro/Sprites/EmojiOne.json.meta
+a87b965a701de3dc31d7401e542b1fc946587f912c51d7a26e46ade9f098bd1a  projects/G-FlabyBirds/Assets/TextMesh Pro/Sprites/EmojiOne.png
+eb63c0321658b980b138ce5f675d44689b8c7144df43976931e132e7706d1e1a  projects/G-FlabyBirds/Assets/TextMesh Pro/Sprites/EmojiOne.png.meta
+41e002b97ba2235689fba502d1ee4419f50ea0095cd3632cdc50bc90ca8a94de  projects/G-FlabyBirds/Assets/TextMesh Pro/Sprites.meta
+8529d84d190a68aeb1a16e0a90308081bd30a738dbcc63c63b2a93c53b9a11b3  projects/G-FlabyBirds/Assets/TextMesh Pro.meta
+643e80908ebb9d52315ab37221fcde7d9cd696dba320ef6ca09a708ab4c611aa  projects/G-FlabyBirds/Assets/tree.png
+7b8dcc23962b74c1e93212abb496f4530388950932a6971413ba7486f1c7108e  projects/G-FlabyBirds/Assets/tree.png.meta
+064979cf22d8f2369e25bd34f512c820a3f4414f3d64d99f95e4efc45b08c977  projects/G-FlabyBirds/Assets/tulll.png
+38e2a76834cb30e1bee11fd506c51b30fa30e8a7517e0ea72ed3c6f1d7335b27  projects/G-FlabyBirds/Assets/tulll.png.meta
+f0c43ae35560f2c48cb58bf8bb9268a0b528fe6d58ce4cac7f2030d0d7b0c323  projects/G-FlabyBirds/Assets/像素风格夜晚补充.png
+bf5c26727affa9f73d165c3a7219be5e721aab91a64a36ccc7baae5b753c6be8  projects/G-FlabyBirds/Assets/像素风格夜晚补充.png.meta
+0a6e89a0f5d677571c54702d88e8ca188d51e953adbe09366f245afcad41b945  projects/G-FlabyBirds/Assets/生成红色方框播放键.png
+6509f0813fa4efa1565572bd9447cbc42d127fa645a7fa76bcab4c75c31c323c  projects/G-FlabyBirds/Assets/生成红色方框播放键.png.meta
+3bed9f34035982dbf666a19f08b8660f94a2d3b309093db6228591bd465a22dd  projects/G-FlabyBirds/Assets/都市背景.png
+01914682783f4b930e252d7783f1faf84e5cd9d4fc1c40d27c8b8516308718b6  projects/G-FlabyBirds/Assets/都市背景.png.meta
+b1a451ae3951e9c0f0f3997418db653d9e77b5cb89aa7548d427230b8ef53a08  projects/G-FlabyBirds/Packages/manifest.json
+fd1e04425649956d63320f22f953374c42c6861a99102cbdd53b59ed95dec810  projects/G-FlabyBirds/Packages/packages-lock.json
+aeedeb3243f07b61dbbe854aa08b5ef6f0b5274dd9852ad9f6129dde3e105a31  projects/G-FlabyBirds/ProjectSettings/AudioManager.asset
+40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623  projects/G-FlabyBirds/ProjectSettings/ClusterInputManager.asset
+bcbde4b212b462560ae157f8f3e3ea32aa74ca4723091ae017a27442eb816f57  projects/G-FlabyBirds/ProjectSettings/DynamicsManager.asset
+f0fff0d841edc41d33a4f70a8c144165f63d7db6c41b75e8878998d1430ebbb3  projects/G-FlabyBirds/ProjectSettings/EditorBuildSettings.asset
+076f3c116ce311a7d5f87b78b2b4610a8cfc4397b9c662594810f29a1525ebff  projects/G-FlabyBirds/ProjectSettings/EditorSettings.asset
+eabbff5716068338470f2437b4f4e784357b40ac60a657ef9d2ccfb8c094d302  projects/G-FlabyBirds/ProjectSettings/GraphicsSettings.asset
+7a1bb836a1008d26d0860d143e9d9df7ca41731d30a72901b518063819c62df2  projects/G-FlabyBirds/ProjectSettings/InputManager.asset
+1e8379a461b10ae09f3f696911088c16875d63e87ed5f2d95df9e1892703f9fd  projects/G-FlabyBirds/ProjectSettings/MemorySettings.asset
+28db9a32b1eebd40fb57b40367780ae2c7722d9268f1f5249e4e09c617046a19  projects/G-FlabyBirds/ProjectSettings/NavMeshAreas.asset
+46395def99a6b5ae38ebb19b3e18f75215a9d4172c219361521a5a51e051f386  projects/G-FlabyBirds/ProjectSettings/NetworkManager.asset
+a87b826416abd32ad232f34801f794004131009bae35571dc4cebbdda89cb9cd  projects/G-FlabyBirds/ProjectSettings/PackageManagerSettings.asset
+50e61d70bc38c632cb0e6efe364a9c5bcfd9a8dbcf4e7b5ecfb06a2030c4518f  projects/G-FlabyBirds/ProjectSettings/Physics2DSettings.asset
+29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c  projects/G-FlabyBirds/ProjectSettings/PresetManager.asset
+a3c8333fa6294eef50ffb890a97ae6300531dfdfd632b07ca3a35c07ba834dc3  projects/G-FlabyBirds/ProjectSettings/ProjectSettings.asset
+831ad29ca739f451f021c4a377e50e99af217e9872f21d6598a61e7206f9f743  projects/G-FlabyBirds/ProjectSettings/ProjectVersion.txt
+c6b5a0f88cd4977d6219918e0e23b1ee361b3ad472809d42921500ed13456b32  projects/G-FlabyBirds/ProjectSettings/QualitySettings.asset
+5baf593374ad67246277a435d8d0ded7167696eef6e05d2d245670e490625d8c  projects/G-FlabyBirds/ProjectSettings/SceneTemplateSettings.json
+8e18b1c820e9c09e16bbd1f1b7842e9fb3b0158a0921b0964e0b8fa12c6e2c01  projects/G-FlabyBirds/ProjectSettings/TagManager.asset
+1a83e54adbbda7c9f4851103a0c6ab7f6448a3343d4ea5b7620452fa08416ecd  projects/G-FlabyBirds/ProjectSettings/TimeManager.asset
+5af4c69bb69f1d9dfbbc47b01eb6522e3ea41e672791e080a003c8deacae9ab5  projects/G-FlabyBirds/ProjectSettings/UnityConnectSettings.asset
+e7bda45bf7a394745fee1316e6c71fa676004d591ad1f3aa247fd3e4ceb86071  projects/G-FlabyBirds/ProjectSettings/VersionControlSettings.asset
+e3e4bfb04f4a57154463c5b7313b79f93980bb5714be84e10d52944056f5c023  projects/G-FlabyBirds/ProjectSettings/VFXManager.asset
+edd2beb4a2e388312b4b7da241aa51070434005d82c59363f1237dd2e567585f  projects/G-FlabyBirds/ProjectSettings/XRSettings.asset
+cd69496af336b91143a30ba73369d76aa2f93bc6c0a7596c5d55234d2d084707  projects/G-FlabyBirds/UserSettings/EditorUserSettings.asset
+940fc060cb38d511af259b543bb779a8e3cb47eae11cb7bd6bc3e125b9a79d3d  projects/G-FlabyBirds/UserSettings/Layouts/default-2022.dwlt
+b11b5f17748c101a036429d09fc035bb3bb065abdee2939eed94b347b393608e  projects/G-FlabyBirds/UserSettings/Search.index
+b3cb2d8e0908098ff3cdc4fddf179fd547b3dd691bad7ac7a5fa21ae4c6b9461  projects/G-FlabyBirds/UserSettings/Search.settings
+6315c0b93fc68871c4ef2e242bdd7bb4d826fdd3dab92f8019714efa5d205942  README.md
+d09b1da28a7dd2a6ec0c30f70ee5ce2e54b413f1b81e5ea7e8b6bf228df81ccf  scripts/pack.py
+6698464a47ae08fdcdf56f41df7bf78940ba04b6e9ca67429183c9164e66b9cd  scripts/verify.py
+9a3ab322c35d6b16c599e306403f7535dc5b343a2f17afd3bbe8ad438194b654  tools/KeyCastLite/app.ico
+18726471fe1a240b96527e7ba0b3d00c77fa45abbd574e03c667c398ec96bc65  tools/KeyCastLite/keycast.ini
+7f0fcac5d4aa054273524ff772cc05f2f07c7855b1fb263f487594aa2e08bc89  tools/KeyCastLite/KeyCastLite.exe
+d1ce8671e8b0145fecb1e2821874de7b708c8d3e916f84d70cb4d8096f6aef53  tools/KeyCastLite/使用说明.md
+f01d3945e93a12b5ae61850e5c4d2b41d59a775f60121c9577550a9570a99b4b  tools/KeyCastLite_v1.0_portable.zip
+0227f14b28ac862c5df40ab76e82a48300f89f5410dfc6410f38427a5a6788cc  tools/SnipLite/app.ico
+9b5647059b6a32067a3cf6190511befcc3f0069d8761a28c22dc1ef6182f21f5  tools/SnipLite/SnipLite.exe
+beb4d39f2cac1295ba58039525f7892f990509306d26b82c7e1a20323a659926  tools/SnipLite/sniplite.ini
+752c795f7b9d0ef029f4cb1efc16b0cc2cfed1a8583e6177e3de56595f92e90e  tools/SnipLite/使用说明.md
+0a06afe96f8d2e07d219d8003c0868cecb337952f78395e5fd8dbb828d58f5e3  tools/SnipLite_v1.0_portable.zip

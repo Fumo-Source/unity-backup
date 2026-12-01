@@ -1,0 +1,242 @@
+[
+  {
+    "id": "visualstudio",
+    "name": "Microsoft Visual Studio Community 2022",
+    "category": "Dev tools",
+    "selected": false,
+    "sizeMB": 1624.0,
+    "downloadUrl": "https://go.microsoft.com/fwlink/?linkid=2189815"
+  },
+  {
+    "id": "visualstudioprofessionalunityworkload",
+    "name": "Unity Game Development for Microsoft Visual Studio Professional 2022",
+    "category": "Plugins",
+    "selected": false,
+    "sizeMB": 312.5,
+    "downloadUrl": "https://aka.ms/vs/17/release/vs_Professional.exe"
+  },
+  {
+    "id": "visualstudioenterpriseunityworkload",
+    "name": "Unity Game Development for Microsoft Visual Studio Enterprise 2019",
+    "category": "Plugins",
+    "selected": false,
+    "sizeMB": 312.5,
+    "downloadUrl": "https://aka.ms/vs/17/release/vs_Enterprise.exe"
+  },
+  {
+    "id": "android",
+    "name": "Android Build Support",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 2091.05,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Android-Support-for-Editor-2022.3.62f1c1.exe"
+  },
+  {
+    "id": "ios",
+    "name": "iOS Build Support",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 2009.32,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-iOS-Support-for-Editor-2022.3.62f1c1.exe"
+  },
+  {
+    "id": "appletv",
+    "name": "tvOS Build Support",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 1989.92,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-AppleTV-Support-for-Editor-2022.3.62f1c1.exe"
+  },
+  {
+    "id": "visionos",
+    "name": "visionOS Build Support",
+    "category": "Platforms",
+    "selected": false,
+    "sizeMB": 2019.64,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-VisionOS-Support-for-Editor-2022.3.62f1c1.exe"
+  },
+  {
+    "id": "linux-il2cpp",
+    "name": "Linux Build Support (IL2CPP)",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 214.33,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Linux-IL2CPP-Support-for-Editor-2022.3.62f1c1.exe"
+  },
+  {
+    "id": "linux-mono",
+    "name": "Linux Build Support (Mono)",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 211.25,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Linux-Mono-Support-for-Editor-2022.3.62f1c1.exe"
+  },
+  {
+    "id": "linux-server",
+    "name": "Linux Dedicated Server Build Support",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 391.26,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Linux-Server-Support-for-Editor-2022.3.62f1c1.exe"
+  },
+  {
+    "id": "mac-mono",
+    "name": "Mac Build Support (Mono)",
+    "category": "Platforms",
+    "selected": false,
+    "sizeMB": 500.65,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Mac-Mono-Support-for-Editor-2022.3.62f1c1.exe"
+  },
+  {
+    "id": "mac-server",
+    "name": "Mac Dedicated Server Build Support",
+    "category": "Platforms",
+    "selected": false,
+    "sizeMB": 1801.57,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Mac-Server-Support-for-Editor-2022.3.62f1c1.exe"
+  },
+  {
+    "id": "universal-windows-platform",
+    "name": "Universal Windows Platform Build Support",
+    "category": "Platforms",
+    "selected": false,
+    "sizeMB": 1997.91,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Universal-Windows-Platform-Support-for-Editor-2022.3.62f1c1.exe"
+  },
+  {
+    "id": "webgl",
+    "name": "WebGL Build Support",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 2582.73,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-WebGL-Support-for-Editor-2022.3.62f1c1.exe"
+  },
+  {
+    "id": "windows-il2cpp",
+    "name": "Windows Build Support (IL2CPP)",
+    "category": "Platforms",
+    "selected": false,
+    "sizeMB": 372.55,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Windows-IL2CPP-Support-for-Editor-2022.3.62f1c1.exe"
+  },
+  {
+    "id": "windows-server",
+    "name": "Windows Dedicated Server Build Support",
+    "category": "Platforms",
+    "selected": false,
+    "sizeMB": 754.55,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/b0109b07edb8/TargetSupportInstaller/UnitySetup-Windows-Server-Support-for-Editor-2022.3.62f1c1.exe"
+  },
+  {
+    "id": "documentation",
+    "name": "Documentation",
+    "category": "Documentation",
+    "selected": true,
+    "sizeMB": 670.72,
+    "downloadUrl": "https://cloudmedia-docs.cdn.unity.cn/docscloudstorage/2022.3/UnityDocumentation.zip"
+  },
+  {
+    "id": "language-ja",
+    "name": "日本語",
+    "category": "Language packs (Preview)",
+    "selected": false,
+    "sizeMB": 2.61,
+    "downloadUrl": "https://new-translate.cdn.unity.cn/v1/live/54/2022.3/ja"
+  },
+  {
+    "id": "language-ko",
+    "name": "한국어",
+    "category": "Language packs (Preview)",
+    "selected": false,
+    "sizeMB": 2.47,
+    "downloadUrl": "https://new-translate.cdn.unity.cn/v1/live/54/2022.3/ko"
+  },
+  {
+    "id": "language-zh-hans",
+    "name": "简体中文",
+    "category": "Language packs (Preview)",
+    "selected": false,
+    "sizeMB": 2.28,
+    "downloadUrl": "https://new-translate.cdn.unity.cn/v1/live/54/2022.3/zh-hans"
+  },
+  {
+    "id": "language-zh-hant",
+    "name": "繁體中文",
+    "category": "Language packs (Preview)",
+    "selected": false,
+    "sizeMB": 2.28,
+    "downloadUrl": "https://new-translate.cdn.unity.cn/v1/live/54/2022.3/zh-hant"
+  },
+  {
+    "id": "android-sdk-ndk-tools",
+    "name": "Android SDK & NDK Tools",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 165.94,
+    "downloadUrl": "https://dl.google.com/android/repository/sdk-tools-windows-4333796.zip"
+  },
+  {
+    "id": "android-sdk-platform-tools",
+    "name": "Android SDK Platform Tools",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 26.89,
+    "downloadUrl": "https://dl.google.com/android/repository/platform-tools_r32.0.0-windows.zip"
+  },
+  {
+    "id": "android-sdk-build-tools",
+    "name": "Android SDK Build Tools",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 137.33,
+    "downloadUrl": "https://dl.google.com/android/repository/build-tools_r34-windows.zip"
+  },
+  {
+    "id": "android-sdk-platforms-33",
+    "name": "Android SDK Platforms 33",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 100.14,
+    "downloadUrl": "https://dl.google.com/android/repository/platform-33_r02.zip"
+  },
+  {
+    "id": "android-sdk-platforms-34",
+    "name": "Android SDK Platforms 34",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 95.37,
+    "downloadUrl": "https://dl.google.com/android/repository/platform-34-ext7_r02.zip"
+  },
+  {
+    "id": "android-sdk-platforms-35",
+    "name": "Android SDK Platforms 35",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 97.94,
+    "downloadUrl": "https://dl.google.com/android/repository/platform-35_r01.zip"
+  },
+  {
+    "id": "android-ndk",
+    "name": "Android NDK",
+    "category": "Platforms",
+    "selected": false,
+    "sizeMB": 2474.4,
+    "downloadUrl": "https://dl.google.com/android/repository/android-ndk-r23b-windows.zip"
+  },
+  {
+    "id": "android-sdk-command-line-tools",
+    "name": "Android SDK Command-Line Tools",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 114.06,
+    "downloadUrl": "https://dl.google.com/android/repository/commandlinetools-win-8092744_latest.zip"
+  },
+  {
+    "id": "android-open-jdk",
+    "name": "OpenJDK",
+    "category": "Platforms",
+    "selected": true,
+    "sizeMB": 222.87,
+    "downloadUrl": "https://download.unitychina.cn/download_unity/open-jdk/open-jdk-win-x64/jdk11.0.14.1-1_85218201fea144521d643808d167605d6d46cd4fe44ee4001991a3a4b76fdd64.zip"
+  }
+]
